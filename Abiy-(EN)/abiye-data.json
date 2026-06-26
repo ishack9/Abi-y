@@ -1,0 +1,730 @@
+{
+  "elbiseler": [
+    {
+      "başlık": "1",
+      "renkVeKumaş": "Elbise, göz alıcı ve sofistike bir açık mavi renkte tasarlanmıştır. Kumaş olarak, akıcı ve yumuşak bir dokunuşa sahip olan şifon benzeri bir materyal kullanılmış.",
+      "kesimVeStil": "Elbise, tek omuzlu ve asimetrik bir kesime sahip. Yan tarafında yer alan yüksek yırtmaç, zarif bir silüet yaratıyor.",
+      "süslemeler": "Omuzdan başlayarak diagonal bir şekilde aşağıya doğru inen gümüş rengi taş işlemeler ve yırtmaç kenarındaki benzer işlemeler dikkat çekiyor.",
+      "genelGörünüm": "Sofistike ve modern bir görünüm sunan bu elbise, açık mavi renk, zarif kesim ve taş işlemeleriyle etkileyici bir tarz yaratıyor."
+    },
+    {
+      "başlık": "2",
+      "renkVeKumaş": "Elbise, açık lavanta renginde, yumuşak ve zarif bir ton kullanılarak tasarlanmış. Kumaş olarak, akıcı ve hafif bir materyal tercih edilmiş.",
+      "kesimVeStil": "Omuzları açıkta bırakan ve derin V yaka detayıyla tamamlanmış bir kesime sahip. Elbisenin etek kısmı hafifçe genişleyerek yere kadar uzanıyor.",
+      "süslemeler": "Göğüs kısmındaki boncuk işlemeli ağ benzeri desen ve yaka kısmında yer alan ince boncuk işlemeleri dikkat çekiyor.",
+      "genelGörünüm": "Modern ve sofistike bir tarzı zarafetle buluşturan bu elbise, lavanta rengi ve akıcı kesimiyle özel davetlerde dikkat çekecek bir görünüm sunuyor."
+    },
+    {
+      "başlık": "3",
+      "renkVeKumaş": "Elbise, derin bir gece mavisi renginde tasarlanmış. Kumaş olarak akıcı ve hafif bir materyal tercih edilmiş.",
+      "kesimVeStil": "Elbise, omuzdan tek kollu olarak tasarlanmış ve asimetrik bir kesim oluşturulmuş. Vücuda oturan yapısı zarif bir silüet yaratıyor.",
+      "süslemeler": "Omuzdan göğüs kısmına doğru inen koyu mavi taş işlemeler elbiseye zarafet katıyor.",
+      "genelGörünüm": "Zarif ve sofistike bir tarzı yansıtan bu elbise, gece mavisi rengi, asimetrik kesim ve taş detayları ile şık bir görünüm sunuyor."
+    },
+    {
+      "başlık": "4",
+      "renkVeKumaş": "Elbise canlı ve zengin bir yeşil renkte tasarlanmış. Kumaş olarak, elbiseye akıcı bir görünüm kazandıran saten benzeri bir materyal tercih edilmiş.",
+      "kesimVeStil": "Elbise, omuzdan kayık yaka tarzında asimetrik bir kesime sahip. Vücuda sıkı bir şekilde oturan kesimi, zarif bir silüet yaratıyor.",
+      "süslemeler": "Omuzdan bele doğru çapraz olarak inen ince boncuk işlemeler ve bel kısmındaki benzer işlemeler elbiseye zarafet katıyor.",
+      "genelGörünüm": "Modern ve sofistike bir tarzı yansıtan bu elbise, yeşil rengi ve zarif detaylarıyla şık bir görünüm sunuyor."
+    },
+    {
+      "başlık": "5",
+      "renkVeKumaş": "Elbise, zarif ve romantik bir pudra pembe renginde tasarlanmış. Kumaş olarak, parlak ve akıcı bir saten tercih edilmiş.",
+      "kesimVeStil": "Straplez üst kısmı ve vücuda oturan yapısı, elbisenin feminen hatları vurgulamasını sağlıyor. Etek kısmındaki yüksek yırtmaç modern bir şıklık sunuyor.",
+      "süslemeler": "Omuzlardan başlayarak kollara kadar inen yoğun payet ve boncuk işlemeleri elbiseye lüks bir hava katıyor.",
+      "genelGörünüm": "Romantik ve zarif bir tarzı lüks detaylarla buluşturan bu elbise, pudra pembe rengi ve göz alıcı süslemeleriyle dikkat çekiyor."
+    },
+    {
+      "başlık": "6",
+      "renkVeKumaş": "Elbise, sofistike bir zeytin yeşili renginde tasarlanmış. Kumaş olarak, mat bir dokuya sahip ve vücuda oturan bir materyal tercih edilmiş.",
+      "kesimVeStil": "Omuzları açıkta bırakan ve vücudu saran bir kesime sahip. Etek kısmı yere kadar uzanarak elbiseye sofistike bir hava katıyor.",
+      "süslemeler": "Göğüs kısmında yer alan boncuk işlemeli ağ deseni elbiseye modern bir dokunuş katıyor.",
+      "genelGörünüm": "Sade ama sofistike bir tarzı yansıtan bu elbise, zeytin yeşili rengi ve zarif süslemeleriyle dikkat çekici bir görünüm sunuyor."
+    },
+    {
+      "başlık": "7",
+      "renkVeKumaş": "Elbise, derin ve zengin bir mavi renkte tasarlanmış. Kumaş olarak, akıcı bir yapı sunan hafif ve dökümlü bir materyal tercih edilmiş.",
+      "kesimVeStil": "Elbise, tek omuzlu bir kesime sahip ve asimetrik bir stil ile tasarlanmış. Vücuda oturan kesimi zarif bir silüet oluşturuyor.",
+      "süslemeler": "Omuzdan başlayarak göğüs ve bel kısmında devam eden ince boncuk işlemeler elbiseye zarif bir parlaklık katıyor.",
+      "genelGörünüm": "Zarif ve modern bir tarzı yansıtan bu elbise, mavi rengi ve ince süslemeleriyle şık bir görünüm sunuyor."
+    },
+    {
+      "başlık": "8",
+      "renkVeKumaş": "Bu elbise, zeytin yeşili renginde tasarlanmış. Kumaş olarak, mat bir saten tercih edilmiş, bu da elbiseye sofistike ve ağırbaşlı bir hava katıyor.",
+      "kesimVeStil": "Elbise, straplez ve vücuda oturan bir kesime sahip. Asimetrik bir drapaj detayı belin üzerinde yer alıyor.",
+      "süslemeler": "Üst kısmında yer alan büyük çiçek motifleri ve göğüs kısmındaki transparan bölgeyi süsleyen çapraz taş işlemeler elbiseye zarafet katıyor.",
+      "genelGörünüm": "Romantik bir tarzla sofistike detayları buluşturan bu elbise, doğadan ilham alan zarif bir görünüm sunuyor."
+    },
+    {
+      "başlık": "9",
+      "renkVeKumaş": "Elbise, dikkat çekici bir mor tonunda tasarlanmış. Kumaş olarak, ışıltılı bir dokuma tercih edilmiş.",
+      "kesimVeStil": "Tek omuzlu ve asimetrik bir kesime sahip. Vücuda oturan tasarımı, bel kısmında stratejik kesiklerle modern ve cesur bir silüet oluşturuyor.",
+      "süslemeler": "Elbisenin yüzeyinde incecik ışıltılar yer alıyor, bu da elbiseye her açıdan parıltılı bir görünüm kazandırıyor.",
+      "genelGörünüm": "Modern ve cesur bir tarzı yansıtan bu elbise, mor rengi ve ışıltılı yüzeyiyle dikkat çekici bir görünüm sunuyor."
+    },
+    {
+        "başlık": "10",
+        "renkVeKumaş": "Elbise, saf ve zarif bir beyaz renkte tasarlanmış. Kumaş olarak, akıcı bir dokuma tercih edilmiş.",
+        "kesimVeStil": "Uzun kollu ve vücuda oturan bir kesime sahip. Üst kısmında yer alan çapraz bant detayları elbiseye zarif bir form kazandırıyor.",
+        "süslemeler": "Omuzlardan başlayarak göğüs kısmına inen boncuk işlemeleri ve göğüs kısmındaki bant detay",
+        "genelGörünüm": "Bu elbise, zarif ve dramatik bir tarzı yansıtan bir tasarıma sahip. Siyah rengi ve dikkat çekici detaylarıyla, gece davetlerinde göz alıcı ve sofistike bir görünüm sunuyor. Bu elbise, kendine güvenen ve şıklığıyla öne çıkmak isteyenler için mükemmel bir tercih."
+    },
+    {
+      "başlık": "11",
+      "renkVeKumaş": "Elbise, klasik siyah renkte tasarlanmış ve mat saten kumaştan üretilmiş. Siyah renk, her zaman zarafet ve şıklığın sembolü olarak tercih edilen bir renktir. Kumaş, vücuda tam oturan ve zarif bir duruş sağlayan mat saten, ayrıca transparan tül detayları da bulunuyor.",
+      "kesimVeStil": "Elbise, vücudu saran uzun bir silüete sahip ve tek omuz detaylı olarak tasarlanmış. Tek omuz kısmında geniş, dökümlü bir parça bulunuyor. Yan yırtmaç detayı, feminenliği ön plana çıkarıyor ve hareket özgürlüğü sağlıyor. Uzun kol detayı ise transparan tül ile dizayn edilmiş.",
+      "süslemeler": "Kol kısmındaki transparan tül üzerine serpiştirilmiş ince payet işlemeler elbiseye zarif bir ışıltı katıyor. Saten kumaşın parlaklığı ile birleşen bu detaylar, elbiseyi sade ama göz alıcı bir hale getiriyor.",
+      "genelGörünüm": "Bu elbise, zarafet ve modernliği bir arada sunan bir tasarıma sahip. Siyah rengi ve transparan detaylarıyla, klasik şıklığı sofistike bir dokunuşla sunarak özel gecelerde fark yaratacak bir seçenek."
+    },
+    {
+      "başlık": "12",
+      "renkVeKumaş": "Elbise siyah renkte ve tamamen payetlerle kaplı bir tasarıma sahip. Ana kumaşı esnek payetli kumaş olup, parlak ve göz alıcı bir görünüm sunuyor. Üst kısmında tül detayları kullanılarak şıklık ve zarafet sağlanmış. Tül, hafif şifon benzeri bir kumaş olup, omuzlardan aşağı doğru dökülerek pelerin etkisi yaratıyor.",
+      "kesimVeStil": "Elbise, vücuda oturan uzun bir balık kesime sahip. Üst kısmında derin bir V yaka ve omuzlarda tül detayları bulunuyor. Tül, pelerin tarzında omuzlardan dökülüyor ve elbiseye sofistike bir hava katıyor. Yan yırtmaç detayı ise hem hareket özgürlüğü sağlıyor hem de feminen bir silüet oluşturuyor.",
+      "süslemeler": "Elbisenin tamamı siyah payetlerle kaplı olup, gece ışıklarında parıldayan bir etki yaratıyor. Üst kısımdaki tül pelerin detayı ve boyunda yer alan tül bant, elbiseye zarif ve asil bir görünüm katıyor.",
+      "genelGörünüm": "Bu elbise, parlak payetler ve tül pelerin detayıyla birleşerek sofistike ve göz alıcı bir görünüm sunuyor. Siyah renk ve lüks detaylarla, gece davetlerinde şıklığını ön plana çıkarmak isteyenler için mükemmel bir tercih."
+    },
+    {
+      "başlık": "13",
+      "renkVeKumaş": "Elbise, zarif bir siyah renkte ve mat saten kumaş kullanılarak tasarlanmış. Siyah rengin asaleti ve saten kumaşın pürüzsüz dokusu, elbiseye sofistike bir hava katıyor. Kumaş, dökümlü ve akıcı bir yapıya sahip.",
+      "kesimVeStil": "Tek omuzlu ve uzun kollu olan elbise, vücuda oturan bir kesime sahip. Omuzdan aşağıya doğru drapeli tasarım detayıyla zarif bir hareketlilik kazandırılmış. Yan yırtmaç, bacak dekoltesi oluşturarak elbiseye modern bir dokunuş katıyor.",
+      "süslemeler": "Elbisenin üst kısmında yer alan siyah dantel işlemeler, elbiseye romantik bir hava katıyor. Ayrıca, bel kısmında da yer alan boncuk işlemeli dantel detayları, elbisenin genel zarafetini artırıyor.",
+      "genelGörünüm": "Bu elbise, siyahın asaleti ve dantel detaylarıyla sofistike bir görünüm sunuyor. Uzun kol ve drapeli tasarımı, modern ve zarif bir tarzı bir araya getiriyor."
+    },
+    {
+      "başlık": "14",
+      "renkVeKumaş": "Elbise, siyah renkte ve üst kısmı yoğun taş işlemeleriyle süslenmiş bir tasarıma sahip. Ana kumaşı hafif, dökümlü bir krep kumaş olup, vücuda tam oturan bir yapıya sahip. Üst kısımda kullanılan transparan tül detaylar, elbiseye zarif bir dokunuş katıyor.",
+      "kesimVeStil": "Elbise, vücuda tam oturan ve bacak kısmında yüksek yırtmaç bulunan bir kesime sahip. Üst kısmında, transparan tül üzerine işlenmiş taşlarla dramatik bir hava yaratılmış. Omuzlardan aşağı doğru dökülen ince tül kollar, pelerin tarzında bir etki yaratıyor.",
+      "süslemeler": "Elbisenin en dikkat çekici süslemesi, üst kısmındaki yoğun taş ve boncuk işlemeleri. Transparan tül üzerine serpiştirilen bu süslemeler, elbiseye ışıkta parıltılı bir görünüm kazandırıyor. Omuzlardan inen tül kollar da zarif boncuk işlemeleriyle tamamlanmış.",
+      "genelGörünüm": "Bu elbise, modern ve zarif detaylarla lüks bir görünüm sunuyor. Taş işlemeleri, tül detayları ve siyah rengin asaleti, özel davetlerde şık ve etkileyici bir görünüm yaratmak isteyenler için mükemmel bir tercih."
+    },
+    {
+      "başlık": "15",
+      "renkVeKumaş": "Elbise, siyah renkte olup, ana kumaşı saten ve üst kısmı ince tül ile kaplanmış. Saten, elbiseye dökümlü ve lüks bir görünüm kazandırıyor, tül kısmı ise zarif bir dokunuş sunuyor. İnce tül üzerine işlenmiş gümüş boncuklar, elbiseyi parlatan bir detay olarak dikkat çekiyor.",
+      "kesimVeStil": "Elbise, bele kadar dar olup, belden itibaren genişleyen A-kesim bir tasarıma sahip. Üst kısmı transparan tül üzerine işlenmiş boncuklarla süslenmiş. Uzun kollu olup, transparan kollar da boncuk işlemelerle detaylandırılmış. Yaka kısmı hafif bir kayık yaka formunda olup zarif bir duruş sergiliyor.",
+      "süslemeler": "Elbisenin en dikkat çekici süslemeleri, üst kısmındaki yoğun boncuk işlemeleri ve kollarındaki boncuk detaylarıdır. Bu işlemeler, elbiseye zarif bir parlaklık katıyor ve tül kısmıyla birleşerek ışıkta parıltılı bir görünüm yaratıyor.",
+      "genelGörünüm": "Bu elbise, zarif ve klasik bir tarzı yansıtan detaylarla dolu. Genişleyen etek kısmı ve boncuk işlemeleriyle dikkat çekici bir şıklık sunarken, siyah saten kumaş elbiseye sofistike bir hava kazandırıyor."
+    },
+    {
+      "başlık": "16",
+      "renkVeKumaş": "Elbise, siyah renkte ve şifon kumaş kullanılarak tasarlanmış. Ana kumaşı akıcı ve hafif bir şifon olup, elbiseye dökümlü bir görünüm kazandırıyor. Siyah rengin asaleti ve şifonun hafifliği, zarafet ve akıcılığı bir araya getiriyor.",
+      "kesimVeStil": "Elbise, pelerin tarzı bir üst tasarıma sahip. Vücuda oturan ve balık kesim olan elbise, omuzlardan aşağı doğru dökülen uzun şifon pelerin detayına sahip. Yüksek boyun kısmı elbiseye klasik ve modern bir duruş katıyor, uzun etek kısmı ise yere kadar uzanarak zarif bir görünüm sağlıyor.",
+      "süslemeler": "Elbisenin sol omuz kısmında yer alan siyah tüy detayı, sade tasarıma hareket ve şıklık katıyor. Bunun dışında minimal bir süsleme tercih edilmiş, bu da elbiseyi sade ama etkileyici bir hale getiriyor.",
+      "genelGörünüm": "Bu elbise, sade ve sofistike bir tarzı yansıtan modern bir tasarıma sahip. Siyah rengin asaleti, şifon pelerin ve omuzdaki tüy detayı ile birleşerek zarif ve etkileyici bir görünüm sunuyor."
+    },
+    {
+      "başlık": "17",
+      "renkVeKumaş": "Elbise, siyah renkte tasarlanmış ve farklı dokularda kumaşlar kullanılmış. Etek kısmında mat saten kumaş tercih edilerek dökümlü ve zarif bir görünüm elde edilmiş. Üst kısmı ise transparan dantel kumaştan yapılmış olup, korse görünümü sağlanmış. Dantel, elbiseye romantik ve sofistike bir hava katıyor.",
+      "kesimVeStil": "Elbisenin üst kısmı korse tarzında tasarlanmış ve transparan dantel kullanılarak çarpıcı bir görünüm yaratılmış. Omuz kısmındaki dantel detayları romantik bir hava katıyor. Etek kısmı, belden aşağı dökümlü bir formda olup, geniş A-kesim bir yapı sunuyor.",
+      "süslemeler": "Üst kısımda, dantelin üzerine işlenmiş parlak taş işlemeleri dikkat çekiyor. Taş detaylar, elbisenin üst kısmını hareketlendiriyor ve ışıkta parıldayan bir efekt oluşturuyor. Omuzlardaki dantel detayları ise elbiseye romantik bir dokunuş katıyor.",
+      "genelGörünüm": "Bu elbise, dantel ve saten kumaşın zarif bir birleşimiyle modern ve sofistike bir görünüm sunuyor. Üst kısımdaki korse tarzı ve taş işlemeler, elbiseye cesur ve romantik bir hava katıyor."
+    },
+    {
+      "başlık": "18",
+      "renkVeKumaş": "Elbise, siyah renkte ve iki farklı doku kullanılarak tasarlanmış. Alt kısmı mat saten kumaş olup, vücuda oturan zarif bir silüet sunuyor. Üst kısmında ise altın ve siyah işlemeli ceket benzeri bir parça yer alıyor. Bu kısım, parlak taş işlemeleri ve altın dokunuşlarla dikkat çekiyor.",
+      "kesimVeStil": "Elbisenin alt kısmı balık kesim olup, vücuda oturan zarif bir silüet sunuyor. Üst kısmında, ceketi andıran bolerodan ilham alınmış bir parça bulunuyor. Uzun kollu bu parça, bel hizasında daralarak aşağıya doğru tüylerle detaylandırılmış. Kollar ve etek ucu tüy detaylarla süslenmiş, bu da elbiseye gösterişli bir hava katıyor.",
+      "süslemeler": "Elbisenin üst kısmı yoğun altın rengi taş işlemeleriyle süslenmiş. Ceket tarzındaki bu kısım, tüy detaylarıyla tamamlanmış olup, kol ve etek ucunda siyah tüyler kullanılmış. Bu süslemeler elbiseye hem zarif hem de gösterişli bir görünüm kazandırıyor.",
+      "genelGörünüm": "Bu elbise, altın ve siyahın birleşimiyle hem zarif hem de iddialı bir görünüm sunuyor. Üst kısmındaki taş işlemeleri ve tüy detaylarıyla gösterişli bir hava katarken, vücuda oturan balık kesim alt kısmı zarif bir silüet yaratıyor."
+    },
+    {
+      "başlık": "19",
+      "renkVeKumaş": "Elbise, siyah renkte ve yumuşak krep kumaştan tasarlanmış. Krep kumaş, esnek ve dökümlü yapısıyla rahat bir giyim sağlarken, vücuda oturan zarif bir silüet sunuyor. Siyah renk, elbisenin klasik ve zarif havasını tamamlıyor.",
+      "kesimVeStil": "Elbise, vücuda oturan balık kesim bir forma sahip. Üst kısmında ceket benzeri bir tasarım yer alıyor. Omuzdan aşağı doğru asimetrik bir detay ve büyük çiçek işlemeleri bulunuyor. Bu detaylar elbiseye modern bir dokunuş katıyor.",
+      "süslemeler": "Omuz kısmında ve ceket tarzı üst parçada büyük çiçek işlemeleri ve boncuk süslemeleri dikkat çekiyor. Bu işlemeler, elbiseye hem sofistike hem de gösterişli bir hava katıyor. Ayrıca, çiçek motiflerinin asimetrik yerleşimi modern bir görünüm sağlıyor.",
+      "genelGörünüm": "Bu elbise, siyahın asaletiyle birleşen modern çiçek işlemeleriyle zarif bir görünüm sunuyor. Ceket tarzı üst kısmı ve balık kesimi ile dikkat çeken bu elbise, özel davetlerde şık bir tercih olacak."
+    },
+    {
+      "başlık": "20",
+      "renkVeKumaş": "Elbise, siyah renkte olup transparan tül kumaşla tasarlanmıştır. Tül kumaşın üzerine işlenen parlak boncuk detayları, elbiseye şık ve parıltılı bir görünüm kazandırıyor. Ana kumaşı ise hafif dökümlü ve zarif bir şekilde vücuda oturan şifon kumaş.",
+      "kesimVeStil": "Elbise, tek omuzlu bir tasarıma sahip ve geniş etek kısmıyla dökümlü bir silüet oluşturuyor. Tek omuz kısmındaki tül, akıcı bir şekilde vücuda otururken, etek kısmı yüksek yırtmaç detayıyla feminen bir duruş sergiliyor. Transparan tül, elbiseye dramatik bir hava katıyor.",
+      "süslemeler": "Elbisenin tamamı, özellikle üst kısmı, transparan tül üzerine işlenmiş parlak boncuklarla süslenmiş. Boncuklar ışıkta parıldayarak elbiseye ışıltılı ve zarif bir görünüm kazandırıyor. Ayrıca, tek omuz detayıyla birleşen bu süslemeler, modern bir dokunuş sağlıyor.",
+      "genelGörünüm": "Bu elbise, şıklığı ve zarafeti bir arada sunan bir tasarıma sahip. Tek omuzlu kesimi, boncuk işlemeleri ve transparan detaylarıyla göz alıcı bir etki yaratıyor. Işıltılı bir görünüm isteyenler için mükemmel bir seçim."
+    },
+    {
+      "başlık": "21",
+      "renkVeKumaş": "Elbise, siyah ve beyaz renklerin kontrastı ile tasarlanmış olup, ana kumaşı saten ve şifon karışımıdır. Siyah saten, elbiseye zarif bir parlaklık katarken, beyaz şifon detayı elbiseye akıcı ve dramatik bir hava kazandırıyor. Bu iki kumaşın birleşimi, modern ve dikkat çekici bir görünüm sunuyor.",
+      "kesimVeStil": "Elbise, tek omuzlu ve vücuda oturan bir kesime sahip. Omuzda büyük beyaz fırfır detayı ve uzun şifon bir parça bulunuyor. Yüksek yırtmaç detayı bacak dekoltesi oluştururken, elbisenin genel hatlarına feminen bir dokunuş katıyor. Siyah ve beyazın kontrastı, elbisenin modern ve şık görünümünü pekiştiriyor.",
+      "süslemeler": "Elbisenin omuz kısmında, beyaz fırfır detayı ve uzun şifon pelerin tarzında bir parça bulunuyor. Fırfır detayının kenarlarında ince parlak taşlar ile süslemeler yapılmış, bu da elbiseye zarif bir ışıltı katıyor. Ayrıca, göğüs kısmında küçük bir pencere detayı yer alıyor.",
+      "genelGörünüm": "Bu elbise, modern ve sofistike bir tasarıma sahip. Siyah ve beyaz renklerin kontrastı, fırfır ve şifon detayları ile birleşerek göz alıcı ve çarpıcı bir görünüm sunuyor. Özel davetlerde dikkat çekmek isteyenler için ideal bir tercih."
+    },
+    {
+      "başlık": "22",
+      "renkVeKumaş": "Elbise, canlı bir zümrüt yeşili renginde olup, krep kumaştan yapılmıştır. Krep kumaş, hafif ve dökümlü yapısıyla zarif bir görünüm sunarken, vücuda oturan kesimiyle vurgulanan şıklık sunuyor. Yeşil renk, doğanın canlılığını yansıtan bir duruş sergiliyor.",
+      "kesimVeStil": "Elbise, tek omuzlu asimetrik bir kesime sahip olup, omuz kısmı şal tarzında aşağı doğru dökülüyor. Vücuda oturan formuyla beli sıkıca kavrayan bir kesimi var ve etek kısmında yüksek bir yırtmaç detay bulunuyor. Elbisenin tasarımı, feminen ve modern bir stil sunuyor.",
+      "süslemeler": "Elbisenin üst kısmında, çapraz gelen askılar boyunca ve bel bölgesinde yer alan ince taş detayları bulunuyor. Bu süslemeler elbiseye parlaklık katarak sade görünümü hareketlendiriyor. Göğüs bölgesinde şeffaf bir tül detayı da bulunuyor, bu da modern bir dokunuş sağlıyor.",
+      "genelGörünüm": "Elbise, canlı yeşil rengi ve modern kesimiyle öne çıkıyor. Şık taş süslemeleri ve yırtmaç detayı ile feminen ve sofistike bir hava yaratıyor. Canlı renk ve dikkat çekici tasarımıyla özel davetlerde cesur bir tercih olacak."
+    },
+    {
+      "başlık": "23",
+      "renkVeKumaş": "Elbise, zümrüt yeşili renkte olup krep kumaştan yapılmıştır. Krep kumaş, elbisenin zarif ve dökümlü duruşunu desteklerken aynı zamanda vücuda oturan bir yapıya sahiptir. Yeşilin bu tonu, elbiseye doğadan ilham alan bir canlılık kazandırıyor.",
+      "kesimVeStil": "Elbise, çapraz bağlanan halter yaka detayıyla dikkat çekiyor. Göğüs kısmında çapraz bantlar ile modern bir dekolte sunulmuş, alt kısım ise vücuda oturan formuyla zarif bir silüet yaratıyor. Yaka kısmındaki çapraz detay, omuzları vurgulayan ve sofistike bir görünüm sağlayan bir tasarım unsuru olarak öne çıkıyor.",
+      "süslemeler": "Elbise, sade bir tasarıma sahip olup, ön planda süsleme olarak yaka ve göğüs kısmındaki çapraz bantlar bulunuyor. Göğüs ortasında bulunan transparan tül detayı elbiseye modern ve zarif bir dokunuş katıyor.",
+      "genelGörünüm": "Bu elbise, zümrüt yeşili rengin canlılığıyla ve çapraz bant detaylarıyla hem modern hem de zarif bir görünüm sunuyor. Şık ve sade tasarımı, vücuda oturan kesimi ve minimal süslemeleriyle göz alıcı bir seçenek."
+    },
+    {
+      "başlık": "24",
+      "renkVeKumaş": "Elbise, açık zeytin yeşili tonunda olup, şifon kumaştan yapılmıştır. Şifon kumaş, ince ve hafif bir dokudadır, bu da elbiseye zarif bir dökümlülük kazandırıyor. Yeşilin bu soft tonu, doğanın dinginliğini yansıtarak sakin ve şık bir duruş sergiliyor.",
+      "kesimVeStil": "Elbise, V yaka detayıyla birlikte, uzun şifon kollarıyla dikkat çekiyor. Kollar, pileli tasarımıyla geniş bir forma sahip olup elbiseye vintage bir hava katıyor. Vücudu saran bel kısmı, büzgülerle hareketlendirilmiş, etek kısmı ise düz inen sade bir kesime sahip. Elbisenin genel silueti feminen ve zarif bir formda.",
+      "süslemeler": "Omuzdan bel kısmına kadar uzanan detaylarda, metalik taşlar ve boncuklar kullanılarak elbise süslenmiş. Bu detaylar, elbiseye hem parlaklık kazandırmış hem de klasik zarafeti modern süslemelerle birleştirmiş.",
+      "genelGörünüm": "Açık zeytin yeşili renkteki bu elbise, sade ama zarif tasarımıyla dikkat çekiyor. Şifon kumaşın hafifliği ve akıcı görünümüyle, süslemeler ve geniş kollar elbiseye hem nostaljik hem de sofistike bir hava katıyor."
+    },
+    {
+      "başlık": "25",
+      "renkVeKumaş": "Elbise, orman yeşili tonlarında olup şifon kumaştan yapılmıştır. Şifonun hafifliği ve akıcı yapısı, elbiseye zarif bir döküm kazandırıyor. Orman yeşili tonu, doğanın güçlü ve sakin enerjisini yansıtıyor. Elbisenin akıcı formu, kumaşın doğal dökümüyle birleşerek şıklık sunuyor.",
+      "kesimVeStil": "Elbise, V yaka detayına sahip ve üst kısmında asimetrik bir drape kullanılarak tasarlanmış. Drape detayları vücudu saran bir formda, omuzlardan bel hizasına kadar dökümlü bir görüntü yaratıyor. Uzun kollu tasarımıyla modern ve sofistike bir duruş sergiliyor. Etek kısmı düz iniyor, bu da elbiseye zarif bir akış sağlıyor.",
+      "süslemeler": "Omuz ve yaka çevresinde yoğunlaşan dantel ve yaprak motifli süslemeler kullanılmış. Boncuk işlemelerle zenginleştirilmiş olan bu detaylar, elbiseye hem zarafet hem de göz alıcı bir parlaklık katıyor.",
+      "genelGörünüm": "Orman yeşili tonlarındaki bu elbise, drape ve dantel detaylarıyla sofistike ve zarif bir görünüm sunuyor. Şifon kumaşın hafifliği ve dökümlü kesimi, elbiseye hareket kazandırırken, süslemeler ona modern ve gösterişli bir hava katıyor."
+    },
+    {
+      "başlık": "26",
+      "renkVeKumaş": "Elbise, canlı bir limon yeşili tonlarında olup ipek karışımlı kumaştan yapılmıştır. İpeksi kumaş, elbiseye zarif bir parlaklık ve pürüzsüz bir doku kazandırıyor. Limon yeşili tonu, elbiseye taze ve dinamik bir enerji katıyor.",
+      "kesimVeStil": "Tek omuzlu bir tasarıma sahip olan bu elbise, üst kısmında büyük, gösterişli bir volan detayı ile dikkat çekiyor. Elbisenin bel kısmında ince bir kemer detayı ve ön kısmında yüksek yırtmaç bulunuyor, bu da şıklığına cesur bir dokunuş katıyor.",
+      "süslemeler": "Volan kısmı ve yırtmaç boyunca ince kristal taşlarla işlenmiş şerit detayları yer alıyor. Bu taş detayları elbiseye parıltı katarken, volan ve kıvrım hatlarını daha belirgin hale getiriyor.",
+      "genelGörünüm": "Modern ve cesur bir tasarıma sahip olan bu elbise, limon yeşili rengi ve dikkat çekici volan detayı ile sofistike ve enerji dolu bir görünüm sunuyor. Yırtmaç ve taş süslemeleriyle hareketlendirilen elbise, zarafetle birleşen canlı bir stil ortaya koyuyor."
+    },
+    {
+      "başlık": "27",
+      "renkVeKumaş": "Elbise, zeytin yeşili tonlarında, parıltılı payetlerle kaplanmış ipek karışımlı kumaştan yapılmıştır. Zeytin yeşili ve parlak payetler, elbiseye göz alıcı bir ışıltı katarken aynı zamanda ipeksi dokusu ile zarif bir görünüm sunuyor.",
+      "kesimVeStil": "Elbise, straplez kesime sahip olup vücudu saran, uzun ve zarif bir şekilde aşağı doğru inen bir siluete sahiptir. Elbisenin yan kısmında üç boyutlu büyük çiçek detayları bulunuyor ve sağ omuzdan başlayan ve yanlardan aşağı süzülen büyük pelerin detayları yer alıyor.",
+      "süslemeler": "Elbise, baştan aşağı parıltılı payetlerle süslenmiştir ve yan kısımlarında iri yaprak formundaki çiçek süslemeleri dikkat çekiyor. Pelerin detayları da elbiseye teatral bir hava katıyor.",
+      "genelGörünüm": "Bu elbise, gösterişli ve dramatik bir görünüm arayanlar için mükemmel bir tercih. Parlak payetler ve üç boyutlu çiçek detayları, cesur ve çarpıcı bir stil sunuyor. Zarif pelerinler de elbisenin asil havasını güçlendiriyor."
+    },
+    {
+      "başlık": "28",
+      "renkVeKumaş": "Elbise, nane yeşili tonlarında, ipek karışımlı şifon kumaştan yapılmıştır. Hafif ve akıcı yapısıyla şifon kumaş, elbiseye zarif bir hareket katmaktadır.",
+      "kesimVeStil": "Elbise, V yaka ve belden genişleyen A-kesim bir modeldir. Göğüs bölgesinden aşağıya doğru akıcı pile detaylarına sahip olup, bel kısmında hacimli bir katman detayı bulunmaktadır.",
+      "süslemeler": "Üst kısmında ince işlenmiş taş ve boncuk detayları göze çarpmaktadır. Ayrıca bel kısmında zarif bir kemer detayı yer alırken, eteğin sol kısmında dikkat çeken büyük bir fiyonk benzeri drape bulunmaktadır.",
+      "genelGörünüm": "Bu elbise, zarif ve sofistike bir görünüm arayanlar için ideal. Şifon kumaşın akıcı ve hafif yapısı, taş işleme ve bel detaylarıyla birleşerek romantik bir hava katıyor."
+    },
+    {
+      "başlık": "29",
+      "renkVeKumaş": "Elbise, pastel yeşil tonlarında olup, şifon kumaş kullanılarak tasarlanmıştır. Şifonun hafif ve transparan yapısı, zarif bir dokunuş katarak elbiseyi hareketli kılmaktadır.",
+      "kesimVeStil": "Straplez, vücuda oturan dar kesim bir modeldir. Bel kısmında pilise detayları ile vücuda şekil kazandırılmış olup, eteğin sol tarafında yırtmaç detayı bulunmaktadır.",
+      "süslemeler": "Omuz kısmında gül detayı ile süslenmiş, omuzdan aşağıya kadar akıcı şifon pelerin detayı dikkat çekmektedir. Göğüs hizasında ise ince taş işlemeler yer almaktadır.",
+      "genelGörünüm": "Bu elbise, pelerin detayı ve belden aşağıya kadar inen pileli yapısı ile hem sofistike hem de zarif bir görünüm sunar. Pastel yeşil tonu, romantik ve doğal bir hava yaratmaktadır."
+    },
+    {
+      "başlık": "30",
+      "renkVeKumaş": "Elbise, metalik gri tonlarında parlak saten kumaştan yapılmıştır. Satenin yumuşak ve akışkan yapısı, elbiseye lüks bir dokunuş katmaktadır.",
+      "kesimVeStil": "V yaka ile tasarlanmış, üst kısmında transparan detaylar bulunan bir modeldir. Göğüs kısmından aşağıya doğru akan bir drape tasarımı, bel kısmında dikkat çeken asimetrik bir hava yaratır.",
+      "süslemeler": "Elbisenin üst kısmında yer alan büyük saten çiçek motifleri ve inci işlemeleri, elbiseye sofistike bir görünüm kazandırmaktadır. Transparan detaylar üzerine yerleştirilmiş bu süslemeler, elbiseyi daha çekici kılmaktadır.",
+      "genelGörünüm": "Bu elbise, üst kısmında bulunan çiçek detayları ve metalik gri tonu ile modern ve sofistike bir hava taşır. Drape tasarımı ve transparan süslemeler elbiseye zarif bir akışkanlık katmaktadır."
+    },
+    {
+      "başlık": "31",
+      "renkVeKumaş": "Elbise, metalik gri tonlarında olup, saten ve organze karışımı kumaşlardan yapılmıştır. Organze kumaş kolları, hafif ve hacimli bir yapı sunarken, elbisenin gövdesindeki saten kumaş, parlak ve sofistike bir görünüm sağlar. Elbisenin üzerindeki işlemeler ise sim ve taş detaylarla zenginleştirilmiştir.",
+      "kesimVeStil": "Elbise, kare yaka kesimi ve uzun, hacimli kollarıyla dikkat çekiyor. Gövde kısmı vücuda tam oturan bir kesime sahip olup, etek kısmına doğru uzanan işlemelerle hareketlendirilmiştir. Zarif ve uzun bir siluet oluşturan elbise, yere kadar uzanmakta ve arka kısmında hafif bir kuyruk detayı bulunmaktadır.",
+      "süslemeler": "Elbise, baştan sona kadar simli taş işlemelerle süslenmiştir. Gövde kısmındaki işlemeler geometrik bir desen oluştururken, etek kısmına doğru saçaklı ve tüy detayları bulunmaktadır. Bu detaylar, elbiseye hem görsel zenginlik hem de hareketlilik katmaktadır.",
+      "genelGörünüm": "Bu elbise, hacimli organze kolları, taş işlemeleri ve metalik gri tonlarıyla dramatik ve sofistike bir görünüm sunmaktadır. Hem gösterişli hem de zarif bir tasarıma sahip olup, özellikle gece davetlerinde öne çıkabilecek bir modeldir."
+    },
+    {
+      "başlık": "32",
+      "renkVeKumaş": "Elbise, açık buz mavisi renginde olup, saten ve dantel kumaşlardan yapılmıştır. Saten kumaş elbiseye parlak ve zarif bir görünüm katarken, kollar ve gövde üzerindeki dantel detaylar daha romantik bir hava sunmaktadır.",
+      "kesimVeStil": "Elbise, derin bir yaka kesimine sahip olup, vücuda oturan bir üst kesim ve dökümlü bir etekle tamamlanmıştır. Yüksek yırtmaç detayı elbisenin modern ve şık görünümünü güçlendirmektedir. Kollar, omuzlardan itibaren kabarık bir yapıya sahip olup bileklere doğru daralan bir kesim sunmaktadır.",
+      "süslemeler": "Gövdedeki dantel işlemeler, ince taş detayları ile süslenmiş olup, elbiseye hem zenginlik hem de ışıltı katmaktadır. Ayrıca, bel kısmında yer alan üç boyutlu çiçek motifleri ve kurdele detayları elbiseye romantik bir dokunuş katmaktadır.",
+      "genelGörünüm": "Bu elbise, açık buz mavisi rengi, dantel ve satenin zarif kombinasyonu ile hem modern hem de klasik unsurları bir araya getirmektedir. Yüksek yırtmaç ve üç boyutlu çiçek detayları ile oldukça dikkat çekici ve sofistike bir modeldir."
+    },
+    {
+      "başlık": "33",
+      "renkVeKumaş": "Elbise, açık mavi renkte olup, saten ve dantel karışımı kumaşlardan yapılmıştır. Transparan üst gövde kısmı, dantel işlemelerle süslenmiş ve belden aşağı doğru saten kumaş devam etmektedir.",
+      "kesimVeStil": "Omuzları açık, bardot yakalı bir kesime sahip olan bu elbise, vücuda tam oturan bir korse görünümüyle dikkat çekmektedir. Yüksek yırtmaç detayı elbiseye hareket katarken, bel kısmındaki kemer detayları modern bir dokunuş sunmaktadır.",
+      "süslemeler": "Gövde kısmında ince dantel işlemeler ve taşlarla yapılmış süslemeler mevcuttur. Bel ve etek bölgesinde de aynı zarif işlemeler yer almaktadır.",
+      "genelGörünüm": "Bu elbise, açık mavi rengi ve zarif dantel işlemeleri ile romantik bir görünüm sunmaktadır. Transparan detaylar elbiseye hem modern hem de sofistike bir hava katmaktadır."
+    },
+    {
+      "başlık": "34",
+      "renkVeKumaş": "Elbise, beyaz renkte olup, ince tül kumaş üzerine boncuk ve payet işlemelerle süslenmiştir. Aynı zamanda tüylü detaylarla zenginleştirilmiştir.",
+      "kesimVeStil": "V yakalı, uzun kollu ve vücudu saran bir kesime sahip olan bu elbise, zarif bir şekilde vücudu takip eden bir siluete sahiptir. Etek uçlarında ve kollarda tüylü detaylar bulunmaktadır.",
+      "süslemeler": "Elbisenin üzeri, inci ve payet işlemeleri ile süslenmiş olup, kollarda ve etek bölgesinde tüy detayları bulunmaktadır. Ayrıca elbisenin genelinde parlak taşlarla yapılmış zarif süslemeler yer alıyor.",
+      "genelGörünüm": "Bu beyaz elbise, modern ve zarif bir görünüme sahip olup, işleme detayları ve tüylü süslemeleriyle sofistike bir hava sunmaktadır. Gelinlik veya özel günlerde tercih edilebilecek gösterişli bir tasarımdır."
+    },
+    {
+      "başlık": "35",
+      "renkVeKumaş": "Elbise beyaz renkte olup, üst kısmı ince tül üzerine dantel işlemeli, alt kısmı ise sade ve dökümlü bir kumaş kullanılarak tasarlanmıştır. Üst kısmındaki tül ve dantel detaylar, elbiseye zarif bir hava katmaktadır.",
+      "kesimVeStil": "Yuvarlak yakalı, uzun kollu ve vücudu saran bir kesime sahip. Bel kısmından itibaren dökümlü bir şekilde aşağıya inen düz bir eteği bulunuyor. Etek kesimi sade ve minimaldir.",
+      "süslemeler": "Elbisenin üst kısmında yoğun dantel işlemeleri ve transparan detaylar bulunmaktadır. Kol ve göğüs kısmında yer alan bu dantel süslemeler, elbiseye romantik bir hava katmaktadır.",
+      "genelGörünüm": "Beyaz renkli bu elbise, sade ve şık bir tasarıma sahip olup, dantel detaylarıyla öne çıkmaktadır. Gelinlik olarak da tercih edilebilecek zarif bir modeldir."
+    },
+    {
+      "başlık": "36",
+      "renkVeKumaş": "Elbise açık gri renkte olup, ince ve dökümlü bir kumaş kullanılarak tasarlanmıştır. Kumaş muhtemelen ipek veya saten karışımıdır, parlak bir görünüme sahiptir.",
+      "kesimVeStil": "Tek omuzlu, vücudu saran ve yırtmaçlı bir kesime sahip. Bir kol uzun dantel detaylarıyla süslenmiş, diğer kol tamamen açık bırakılmıştır. Elbisenin alt kısmı ise düz ve minimal bir şekilde aşağıya dökülmektedir.",
+      "süslemeler": "Elbisenin dantel kollu kısmında taşlı işlemeler yer almakta ve vücuda doğru kıvrılan çizgisel desenlerle süslenmiştir. Göğüs kısmında asimetrik bir kesimle transparan detay bulunuyor.",
+      "genelGörünüm": "Açık gri tonlarındaki bu elbise, zarif ve modern bir görünüme sahiptir. Tek omuz detayı ve taşlı süslemeleriyle dikkat çeken, sofistike bir tasarım sunmaktadır."
+    },
+    {
+      "başlık": "37",
+      "renkVeKumaş": "Elbise açık pembe renkte, dökümlü ve zarif bir kumaş kullanılarak tasarlanmıştır. Kumaş muhtemelen saten veya kreptir, ince dokusu ve mat parlaklığı ile dikkat çekmektedir.",
+      "kesimVeStil": "Tam boy, uzun kollu ve yüksek yakalı bir elbise. Vücuda oturan yapısıyla zarif bir görünüm sunuyor. Etek kısmında asimetrik bir kesim bulunmakta ve kol detayları ile zarif hatlara sahip.",
+      "süslemeler": "Yaka ve kol manşetlerinde yoğun taş işlemeleri mevcut. Ayrıca elbisenin yan kısımlarında da taşlarla süslemeler yapılmış, bu detaylar elbiseye ışıltılı bir görünüm kazandırıyor.",
+      "genelGörünüm": "Elbise, hem zarif hem de sade bir stil sunuyor. Taş işlemeler ve yüksek yakası ile oldukça sofistike bir havası var. Modern ve klasik detayların birleşimiyle ön plana çıkıyor."
+    },
+    {
+      "başlık": "38",
+      "renkVeKumaş": "Elbise, açık bej renkte zarif ve akıcı bir kumaştan yapılmıştır. Muhtemelen saten veya krep kumaş kullanılmıştır, bu kumaşın hafif parlak ve dökümlü bir yapısı bulunmaktadır.",
+      "kesimVeStil": "Tek omuz açıkta bırakan bir modeldir. Asimetrik kesim ve uzun, dar etek kısmında yüksek yırtmaç detayı yer almakta. Elbisenin vücuda oturan formu, zarif ve feminen bir görünüm sağlar.",
+      "süslemeler": "Elbisenin ön kısmında ve omuz detaylarında, gümüş renkli taş işlemeler bulunmaktadır. İşlemeler, elbisenin kenar kısımlarında ve omuz hizasında dikkat çeker, elbiseye ekstra bir ışıltı katar.",
+      "genelGörünüm": "Modern ve sofistike bir görünüm sunan bu elbise, asimetrik kesimi ve zarif taş işlemeleriyle göz alıcıdır. Uzun yırtmaç ve tek omuz detayı, feminen ve güçlü bir hava yaratmaktadır."
+    },
+    {
+      "başlık": "39",
+      "renkVeKumaş": "Elbise, açık gri renkte akıcı ve parlak bir kumaştan yapılmıştır. Muhtemelen ipek veya saten benzeri bir kumaş tercih edilmiştir.",
+      "kesimVeStil": "Tek omuz detaylı asimetrik bir modeldir. Bir omuzu kapalı ve uzun balon kollu, diğer omuzu açık bırakılmıştır. Elbisenin vücuda oturan kesimi zarif ve feminen bir görünüm sunar.",
+      "süslemeler": "Omuzda çiçek şeklinde drapeli bir detay bulunurken, omuz hattı ve bel kısmında gümüş taş işlemeleri yer alır. İşlemeler elbiseye parlaklık katarak göz alıcı bir etki yaratır.",
+      "genelGörünüm": "Tek omuz ve taş işlemeleriyle öne çıkan bu elbise, modern ve zarif bir tasarıma sahiptir. Elbisenin omuz ve belindeki detaylar sofistike bir görünüm kazandırır."
+    },
+    {
+      "başlık": "40",
+      "renkVeKumaş": "Elbise, açık pembe tonlarında, hafif parlak bir kumaştan yapılmıştır. Kumaşın akıcı ve dökümlü yapısı, saten ya da ipek tarzı bir kumaş olduğunu düşündürmektedir.",
+      "kesimVeStil": "Yüksek yakalı ve uzun kollu, vücuda oturan bir kesime sahip olan bu elbise, zarif bir silüet yaratıyor. Beldeki kemer detayı ve kumaşın bükümlü yapısı bel vurgusunu güçlendiriyor.",
+      "süslemeler": "Omuz ve belde gümüş işlemeler yer alıyor. İşlemeler, elbiseye sofistike bir hava katarken dikkat çekici bir detay olarak öne çıkıyor.",
+      "genelGörünüm": "Gümüş işlemelerle zenginleştirilmiş bu elbise, sade ama zarif bir tasarıma sahip. Klasik bir görünüm sunarken aynı zamanda modern detaylarla güçlendirilmiş."
+    },
+    {
+      "başlık": "41",
+      "renkVeKumaş": "Elbise, gül kurusu ve bronz tonlarında, parlak bir kumaştan yapılmıştır. Üst kısmı saten benzeri bir materyalden, etek kısmı ise simli, ışıltılı bir kumaştan oluşmaktadır.",
+      "kesimVeStil": "Omuzları açıkta bırakan, dökümlü bir üst tasarıma sahip olan bu elbise, uzun etek kısmı ile prenses tarzı bir görünüm sunmaktadır. Etek kısmı yere kadar uzanır ve hafif bir hacim kazandırılmıştır.",
+      "süslemeler": "Bel kısmında ve kollarında detaylı gümüş işlemeler bulunmaktadır. Elbisenin üst kısmı drapeli bir şekilde tasarlanmış olup, omuzdan bel kısmına kadar zarif bir şekilde sarılmıştır.",
+      "genelGörünüm": "Zarif ve gösterişli bir tasarıma sahip olan bu elbise, klasik bir şıklığı modern dokunuşlarla harmanlamaktadır. Işıltılı ve dikkat çekici bir görünüm sunar."
+    },
+    {
+      "başlık": "42",
+      "renkVeKumaş": "Elbise, bronz ve altın tonlarında bir kumaştan yapılmıştır. Üst kısım parlak ve simli dokulara sahip olup, kol ve yan detaylar ışıltılı taşlarla süslenmiştir.",
+      "kesimVeStil": "Tek omuzdan çapraz şekilde geçen drapeli bir tasarıma sahip olan bu elbise, vücuda oturan zarif bir kesime sahiptir. Etek kısmı uzun ve yere kadar uzanan, dar bir formda tasarlanmıştır.",
+      "süslemeler": "Simli ve taş işlemeli kumaş detayları, elbisenin alt kısmını ve kollarını süslemektedir. Üst kısım drape detayları ile hareketlendirilmiştir.",
+      "genelGörünüm": "Zarif ve sofistike bir görünüm sunan bu elbise, özel davetlerde ve kırmızı halı etkinliklerinde tercih edilebilecek şık bir seçenektir."
+    },
+    {
+      "başlık": "43",
+      "renkVeKumaş": "Elbise, parlak bir pembe saten kumaştan yapılmıştır. Kolları simli ve taş işlemeleriyle dikkat çekmektedir.",
+      "kesimVeStil": "Elbise omuzları açık, straplez tarzda tasarlanmış olup, gövde kısmı drapeli bir yapıya sahiptir. Etek kısmında yüksek bir yırtmaç bulunur, bu da hem zarafet hem de hareketlilik sağlar.",
+      "süslemeler": "Kollar, ışıltılı taş ve sim işlemeleriyle süslenmiştir. Göğüs kısmı drapelerle hareketlendirilmiştir.",
+      "genelGörünüm": "Zarif ve göz alıcı bir görünüm sunan bu elbise, özel davetler ve gece etkinlikleri için ideal bir seçimdir. Parlak kumaşı ve taş detaylarıyla dikkat çeker."
+    },
+    {
+      "başlık": "44",
+      "renkVeKumaş": "Elbise, koyu mavi renkte akıcı ve zarif bir kumaştan yapılmıştır. Yumuşak, dökümlü bir kumaşı vardır.",
+      "kesimVeStil": "Uzun kollu ve derin yırtmaçlı olan elbise, omuz detaylarında ve bel kısmında çapraz drapelerle vücuda oturur. Uzun ve zarif bir tasarıma sahiptir.",
+      "süslemeler": "Omuz ve bel bölgelerinde taşlı işlemelerle hareketlendirilmiştir. Drapeler ve taş detayları, elbiseye sofistike bir hava katar.",
+      "genelGörünüm": "Bu elbise, modern ve şık bir görünüm sunar. Hem resmi etkinlikler hem de özel davetler için idealdir."
+    },
+    {
+      "başlık": "45",
+      "renkVeKumaş": "Elbise, koyu mavi şifon kumaştan yapılmış olup hafif ve akıcı bir yapıya sahiptir.",
+      "kesimVeStil": "Yüksek yaka ile vücuda tam oturan bir kesime sahip olup, bel bölgesindeki hafif büzgüler elbiseye hareket kazandırır. Omuzlardan başlayan uzun pelerin detayı, zarif bir silüet yaratır.",
+      "süslemeler": "Bel ve göğüs bölgesindeki ince gümüş işlemeler, elbiseye sofistike bir detay ekler.",
+      "genelGörünüm": "Akıcı ve zarif bir hava sunan bu elbise, özellikle resmi davetler için idealdir ve büyüleyici bir görünüm sağlar."
+    },
+    {
+      "başlık": "46",
+      "renkVeKumaş": "Elbise, koyu lacivert tonlarında olup, şifon ve tül detaylarıyla zarif bir dokunuş sergiliyor.",
+      "kesimVeStil": "Uzun kollu ve vücuda oturan kesimiyle şıklığı ve zarafeti yansıtır. Drapeli omuz detayıyla daha zarif bir görünüm sağlanmış.",
+      "süslemeler": "Tül kollarında ve bel kısmında yoğun işlenmiş parıltılı boncuk ve payet detayları mevcut.",
+      "genelGörünüm": "Bu elbise, gece davetleri veya özel etkinlikler için zarif ve dikkat çekici bir seçenek sunuyor."
+    },
+    {
+      "başlık": "47",
+      "renkVeKumaş": "Elbise, lacivert ve gri tonlarında olup, saten ve payetli kumaşların birleşimiyle dikkat çekici bir kontrast oluşturuyor.",
+      "kesimVeStil": "Omuzları açıkta bırakan, straplez bir tasarıma sahip. Düz ve uzun bir kesime sahip elbise, asimetrik katmanlı detaylarıyla modern bir görünüm sunuyor.",
+      "süslemeler": "Elbisenin tamamı ince payetlerle işlenmiş, parlak bir görünüm sağlıyor. Yan kısmındaki fiyonk detayı zarafeti artırıyor.",
+      "genelGörünüm": "Bu elbise, özellikle gece davetleri için zarif ve modern bir seçenek sunuyor, sofistike tasarımıyla dikkat çekiyor."
+    },
+    {
+      "başlık": "48",
+      "renkVeKumaş": "Elbise açık mavi tonlarında olup saten kumaştan yapılmıştır, zarif bir parlaklık sunuyor.",
+      "kesimVeStil": "Tek omuzlu, pliseli detaylarla süslenmiş bir tasarıma sahiptir. Omuzda büyük bir çiçek detayı bulunmaktadır, elbisenin alt kısmı ise yere kadar uzanarak zarif bir görünüm sunuyor.",
+      "süslemeler": "Omuzdaki büyük çiçek ve omuz boyunca devam eden pliseli detaylar elbiseye dikkat çekici bir hava katıyor.",
+      "genelGörünüm": "Bu elbise, sofistike ve modern bir tasarıma sahiptir. Özellikle özel davetlerde tercih edilebilecek zarif bir seçimdir."
+    },
+    {
+      "başlık": "49",
+      "renkVeKumaş": "Elbise gri tonlarında olup parıltılı metalik detaylar ve şeffaf kumaşlarla tamamlanmış.",
+      "kesimVeStil": "V yaka detaylı, korsajlı üst kısmı ve altına doğru genişleyen modern ve şık bir tasarıma sahiptir. Alt kısmında kat kat dökümlü detaylar bulunuyor.",
+      "süslemeler": "Göğüs ve bel kısmında ince işçilikle yapılmış detaylar bulunuyor. Elbisenin tamamı parıltılı kumaşla işlenmiş.",
+      "genelGörünüm": "Bu elbise, gösterişli ve zarif bir duruş sergileyerek, özellikle gece davetleri ve özel etkinlikler için ideal bir seçim sunuyor."
+    },
+    {
+      "başlık": "50",
+      "renkVeKumaş": "Elbise koyu bordo renkte olup, ince tül ve pırıltılı kumaş detaylarıyla tamamlanmış. Kumaş, hafif ve akıcı bir dokuda olup vücuda zarif bir şekilde oturuyor.",
+      "kesimVeStil": "V yaka tasarımı olan elbise, üst kısmı bedeni sıkıca saran bir korsaj ile başlayıp, belden itibaren aşağı doğru dökümlü ve geniş bir etekle sonlanıyor. Omuzlardan başlayarak yere kadar uzanan şeffaf tül pelerin kollar, elbiseye dramatik bir hava katıyor. Ayrıca kollar, pelerin şeklinde, bedenden uzak, hafif bir genişlikle düşüyor.",
+      "süslemeler": "Elbisenin üst kısmında göğüs ve bel bölgesinde yer alan detaylar, ince el işçiliği ile yapılmış. Elbisenin geneline dağılmış, özellikle omuz, göğüs ve kol bölgelerinde yoğunlaşan küçük pırıltılı taşlar ve boncuk süslemeleri var. Bu süslemeler, elbiseye zarif bir parlaklık katarak göz alıcı bir etki yaratıyor. Tül pelerin kollar da ince boncuk işçiliğiyle süslenmiş, elbisenin şıklığını artırıyor.",
+      "genelGörünüm": "Elbise, asil ve sofistike bir tarz sunuyor. Zarif detayları ve dikkat çekici kırmızı tonuyla özellikle gece davetlerinde, galalarda ve özel etkinliklerde öne çıkmak isteyenler için ideal bir tercih. İnce süslemeler ve tül detaylar, elbiseye romantik ve zarif bir dokunuş katıyor."
+    },
+    {
+      "başlık": "51",
+      "renkVeKumaş": "Elbise koyu gri renkte, pırıltılı ve metalik bir kumaş ile tasarlanmış. Kumaş, vücuda oturan ve esnek bir yapıya sahip, hafif parıltılar içeren ince detaylarla tamamlanmış.",
+      "kesimVeStil": "Kalp yaka detayı olan elbise, omuzları hafifçe açıkta bırakan uzun kollu bir tasarıma sahip. Elbise, vücudu sıkıca saran, diz hizasına kadar inen dar bir kesime sahip olup, bacak kısmında yüksek yırtmaç detayı bulunuyor.",
+      "süslemeler": "Elbisenin üzerinde pırıltılı taş işlemeleri, özellikle göğüs, bel ve kollarda yoğunlaşmış. Kolları şeffaf tül kumaştan olup, minik taşlarla süslenmiş. Ayrıca, elbisenin ön kısmında zikzak deseni oluşturan parlak detaylar mevcut.",
+      "genelGörünüm": "Bu elbise, iddialı ve sofistike bir duruş sergiliyor. Özellikle parıltılı detayları ve yüksek yırtmaçlı tasarımıyla, gece davetleri ve özel etkinliklerde göz kamaştırıcı bir görünüm sunuyor. Zarif ve aynı zamanda çekici bir tercih."
+    },
+    {
+      "başlık": "52",
+      "renkVeKumaş": "Elbise, açık gri tonlarında parıltılı dokuma ile tasarlanmış. Elbisenin kumaşı tamamen pırıltılı dokularla bezeli olup, şeffaf detaylarla tamamlanmış.",
+      "kesimVeStil": "Yüksek boyunlu, zarif bir yaka tasarımına sahip olan elbise, omuzlardan aşağıya dökülen şeffaf pelerin detayı ile modern bir hava katıyor. Vücuda tam oturan kesimiyle ince bel hattını vurgulayan, balık formunda bir etek kesimi bulunuyor.",
+      "süslemeler": "Elbisenin üst kısmında ince işçilikle yapılmış taş ve sim detayları bulunuyor. Gövde kısmı pırıltılı taşlarla tamamen kaplanmış olup, bel kısmında çapraz kuşak detayı yer alıyor. Pelerin detayı ise şeffaf tül kumaş ile zarif bir tamamlayıcı görev üstleniyor.",
+      "genelGörünüm": "Bu elbise, zarif ve güçlü bir görünüm sunuyor. Özellikle pelerin detayı ve vücuda oturan yapısı, sofistike bir duruş sergileyerek gece davetlerinde dikkat çekici bir tercih sunuyor. Pırıltılı taş işlemeleri, elbiseye şıklık katıyor."
+    },
+    {
+      "başlık": "53",
+      "renkVeKumaş": "Elbise, derin mor tonlarında olup, akıcı ve zarif bir şifon kumaşla yapılmıştır. İnce, dökümlü bir yapıya sahip olan kumaş, elbiseye hafif bir hareketlilik katıyor.",
+      "kesimVeStil": "Tek omuz detaylı, omuzdan dökülen şifon parçalarla süslenmiş bu elbise, balık formunda bir eteğe sahip. Vücuda tam oturan kesimiyle zarif bir görünüm sunuyor. Göğüs kısmındaki keskin hatlar ve bel kısmındaki katlanmış kumaş detayları dikkat çekiyor.",
+      "süslemeler": "Omuzdan başlayıp göğüs kısmına kadar uzanan parlak taş işlemeleri, elbiseye zarif bir ışıltı katıyor. Şifon pelerin tarzındaki detaylar elbiseye ekstra bir hareket kazandırıyor. Ayrıca bel kısmındaki transparan detaylar modern ve sofistike bir hava katıyor.",
+      "genelGörünüm": "Bu elbise, zarif ve modern çizgileri ile özel davetlerde göz alıcı bir görünüm sunuyor. Morun derin tonları ve taş süslemeleri, elbiseye lüks bir hava katarken, dökümlü şifon detaylar elbisenin hareketliliğini artırıyor."
+    },
+    {
+      "başlık": "54",
+      "renkVeKumaş": "Elbise, açık lila tonlarında olup, yumuşak ve akıcı bir şifon kumaşla tasarlanmıştır. Düzgün bir şekilde vücuda otururken, omuzlardan dökülen kumaşla asil bir görünüm sunar.",
+      "kesimVeStil": "Vücuda oturan bir balık formuna sahip olan elbise, drapeli göğüs kısmı ve pelerin tarzında omuzlardan dökülen kumaşıyla dikkat çeker. Göğüs kısmı derin bir V yaka ile kesilmiş olup, pelerin şeklindeki kumaşla kaplanmıştır. Etek kısmı hafif bir genişlik kazanarak zarif bir şekilde yere dökülür.",
+      "süslemeler": "Göğüs kısmında yer alan zincir tarzında sıralanmış inci işlemeler, elbiseye sofistike bir detay katmaktadır. Drapeler, hem zarif hem de modern bir hava katar. Elbisenin bel ve göğüs kısmındaki ince işçilikle yapılmış işlemeler, lila tonlarıyla uyumlu bir ışıltı sunuyor.",
+      "genelGörünüm": "Bu elbise, hem şık hem de zarif bir duruş sergiliyor. Lila renginin sakinliği ve şifon kumaşın akıcı yapısıyla, pelerin detayları elbiseye özgün bir hava katıyor. İdeal olarak akşam davetlerinde veya özel günlerde kullanılabilecek zarif ve modern bir seçenek."
+    },
+    {
+      "başlık": "55",
+      "renkVeKumaş": "Elbise, derin mor tonlarında olup, akıcı bir kumaşla tasarlanmıştır. Yumuşak ve zarif duruşu, rengiyle etkileyici bir uyum içerisindedir.",
+      "kesimVeStil": "Tek omuz detayıyla asimetrik bir tasarım sunan elbise, vücuda oturan ve belden aşağıya doğru dökümlü bir kesime sahiptir. Omuz kısmında kumaşın katlanarak oluşturduğu detay, elbiseye hareket katar.",
+      "süslemeler": "Bel ve omuz kısmında taş işlemeli süslemeler yer almaktadır. Süslemeler elbiseye zarif bir parlaklık kazandırıyor. Drapeler, özellikle bel hattında hoş bir detay oluştururken, omuzdan aşağıya dökülen uzun parça elbiseye sofistike bir hava katıyor.",
+      "genelGörünüm": "Bu elbise, şıklığı ve zarafeti bir araya getirerek modern bir gece elbisesi görünümü sunuyor. Mor tonları, işlemelerle birleşerek hem çarpıcı hem de sofistike bir hava katıyor. Özel davetler ve resmi etkinlikler için uygun bir seçenek olarak öne çıkıyor."
+    },
+    {
+      "başlık": "56",
+      "renkVeKumaş": "Elbise, zarif bir lavanta tonunda olup, akıcı ve hafif bir şifon kumaşla tasarlanmıştır. Morun yumuşak tonları elbiseye huzurlu bir görünüm kazandırıyor.",
+      "kesimVeStil": "Boğazlı yaka detayıyla boynu zarif bir şekilde saran bu elbise, bel kısmına doğru hafifçe bollaşan ve kat kat dökümlü bir kesime sahiptir. Gövdeden aşağıya doğru genişleyen bu dökümlü etek, akıcı bir görünüm sunar. Elbisenin kolları pelerin stili olarak uzanarak dramatik bir hava katar.",
+      "süslemeler": "Omuzlardan pelerin detaylarına kadar inen ince işlenmiş taş işlemeler elbiseye sofistike bir parlaklık katıyor. Yaka kısmında da taşlarla süslenmiş detaylar mevcut olup, üst kısmı hareketlendiren zarif bir dokunuş sağlıyor.",
+      "genelGörünüm": "Bu elbise, kraliyet havasını yansıtan detaylarıyla şıklığı ve zarafeti ön plana çıkarıyor. Taş işlemeleri ve pelerin detayları, elbiseyi gösterişli bir hale getirirken aynı zamanda klasik bir zarafet sunuyor. Resmi davetler, balolar ve özel geceler için mükemmel bir seçim."
+    },
+    {
+      "başlık": "57",
+      "renkVeKumaş": "Elbise, lavanta tonlarında olup, yumuşak ve esnek bir kumaşla tasarlanmıştır. Metalik ve parlak taş detaylarla süslenmiş olan kumaş, zarif bir parlaklık katmaktadır.",
+      "kesimVeStil": "Yüksek yaka ve tek omuz detayına sahip olan bu elbise, modern ve şık bir tarzı yansıtır. Vücudu saran kesimiyle şıklığı vurgulayan elbisenin eteği yırtmaçlıdır. Omuzdan aşağıya doğru uzanan dökümlü detaylar, elbiseye dramatik bir hava katar.",
+      "süslemeler": "Omuzdan başlayıp boyun kısmını ve eteğin kenarını çevreleyen taş işlemeleri dikkat çekicidir. Metalik taşlar elbiseye sofistike bir dokunuş eklerken, yırtmaçlı tasarım elbiseye modern bir zarafet katar.",
+      "genelGörünüm": "Bu elbise, minimal çizgileri ve taş detaylarıyla sade ama etkileyici bir görünüm sunuyor. Hem zarif hem de iddialı olan bu tasarım, özellikle özel davetler ve gece etkinlikleri için mükemmel bir seçim."
+    },
+    {
+      "başlık": "58",
+      "renkVeKumaş": "Elbise, açık gri tonlarında olup, hem mat hem de parıltılı kumaşların kombinasyonu ile tasarlanmıştır. Şeffaf kollar ve parlak işlemeler, elbiseye zarif bir ışıltı katmaktadır.",
+      "kesimVeStil": "Bu omuzları açık tasarıma sahip elbise, vücudu saran fit kesimi ve çift yırtmaçlı eteği ile dikkat çekmektedir. Yırtmaçlar elbiseye hareket katarken, tasarım hem sofistike hem de cesur bir görünüm sunuyor.",
+      "süslemeler": "Göğüs ve bel bölgesinden aşağıya doğru devam eden metalik çiçek işlemeleri ve parlak taş detayları ile bezeli. Kollar ise şeffaf tül üzerinde yoğun parıltılı taşlarla süslenmiştir. Gövde kısmındaki çiçek motifleri, elbiseye romantik bir dokunuş katıyor.",
+      "genelGörünüm": "Bu elbise, zarif ve gösterişli detayları bir araya getirerek hem modern hem de klasik bir hava yaratıyor. Özel davetler ve gece etkinlikleri için ideal bir seçim olup, hem feminen hem de güçlü bir stil sergiliyor."
+    },
+    {
+      "başlık": "59",
+      "renkVeKumaş": "Elbise, koyu gri tonlarında olup parlak ve ışıltılı kumaşla tasarlanmıştır. Kumaş, vücuda oturan ve ince parıltılarla bezenmiş detaylara sahip.",
+      "kesimVeStil": "Düz ve vücudu saran fit kesime sahip olan bu elbise, uzun kollu ve geniş dökümlü pelerin tarzı bir üst katmanla tamamlanmış. Belde yer alan ince bir kemer, vücudun şeklini öne çıkarıyor.",
+      "süslemeler": "Elbisenin ana gövdesi ince parıltılı kumaşla kaplanmış olup, pelerin kısmı sade bir tül görünümüne sahip. Yaka bölgesinde hafif drape detaylar bulunuyor.",
+      "genelGörünüm": "Bu elbise, zarif ve asil bir duruş sergiliyor. Özellikle gece davetleri veya özel etkinliklerde giyilmek için mükemmel bir seçenek. Hem modern hem de klasik unsurları bir arada barındırıyor."
+    },
+    {
+      "başlık": "60",
+      "renkVeKumaş": "Elbise, sıcak kahverengi tonlarında, hafif parıltılı kumaştan yapılmış. Parlaklık, kumaşın her yerine yayılmış olup sade ama gösterişli bir etki yaratıyor.",
+      "kesimVeStil": "Tek omuzu açıkta bırakan drapeli bir tasarıma sahip. Bel kısmında ince bir kemer detayı bulunuyor ve pelerin tarzında dökümlü uzun bir kol mevcut. Elbisenin genel yapısı rahat ve akıcı bir şekilde vücudu sarıyor.",
+      "süslemeler": "Sol kolunda ince dokuma ve file detayıyla işlenmiş bölge bulunuyor. Belde yer alan ince zincirli kemer elbiseye zarif bir dokunuş katmış.",
+      "genelGörünüm": "Bu elbise, hem asil hem de şık bir görünüme sahip olup, özellikle klasik davetler için mükemmel bir seçenek sunuyor. Akıcı kumaşı ve pelerin detayları ile hareketli ve elegant bir tarz sergiliyor."
+    },
+    {
+      "başlık": "61",
+      "renkVeKumaş": "Elbise koyu mor tonlarında, üst kısmında dantel detaylı ve alt kısmı sade, akıcı bir kumaşla tamamlanmış. Dantel kollar ve gövde kısmındaki işlemeler, elbiseye zarif bir görünüm katıyor.",
+      "kesimVeStil": "Off-shoulder (omuzları açıkta bırakan) bir tarzda tasarlanmış, uzun kollu ve vücuda oturan balık kesimli bir model. Elbise, alt kısma doğru akıcı bir şekilde genişliyor ve yere kadar uzanıyor.",
+      "süslemeler": "Göğüs kısmında ve kollarında yoğun dantel detayları mevcut. Üst kısımda yer alan işlemeler, elbiseye sofistike bir hava katarken, alt kısımda sadelik korunmuş.",
+      "genelGörünüm": "Bu elbise, zarif ve etkileyici bir duruşa sahip olup, özellikle düğünler ve özel davetler için ideal bir seçim. Dantel detayları ve akıcı kesimiyle hem modern hem de klasik bir görünüm sunuyor."
+    },
+    {
+      "başlık": "62",
+      "renkVeKumaş": "Elbise deniz köpüğü yeşili tonlarında olup, üst kısmı parlak ve payetli detaylarla süslenmiştir. Alt kısmı ise saten kumaştan yapılmış, akıcı ve parlak bir görünüm sunuyor.",
+      "kesimVeStil": "V yaka detayıyla ön plana çıkan, bel kısmında kemerle vurgulanan, uzun kollu ve belden aşağıya doğru genişleyen bir kesime sahip. Elbisenin alt kısmı A-kesim olup yere kadar uzanıyor, bu da ona prenses tarzında bir hava katıyor.",
+      "süslemeler": "Üst kısım tamamen payetlerle işlenmiş olup, kol ve göğüs kısmında yoğun parlaklık dikkat çekiyor. Beldeki kemer, elbiseye modern bir detay ekliyor.",
+      "genelGörünüm": "Bu elbise, zarif ve göz alıcı bir duruşa sahip. Özellikle davetler ve özel etkinlikler için mükemmel bir tercih. Parlak detaylarıyla modern ve şık bir stil sunarken, geniş kesimiyle de rahat bir kullanım sağlıyor."
+    },
+    {
+      "başlık": "63",
+      "renkVeKumaş": "Elbise bordo tonlarında olup, üst kısmı parlak payetler ve işlemeli detaylarla süslenmiş. Şeffaf tül detayları ile zarif bir görünüm elde edilmiş.",
+      "kesimVeStil": "Tamamen vücuda oturan, uzun kollu bir tasarıma sahip. Belden aşağı doğru hafifçe genişleyen bir kesime sahip olan elbisenin eteği kat kat tül kumaşla tamamlanmış. Gösterişli ama sofistike bir stil sunuyor.",
+      "süslemeler": "Üst kısmında yoğun payet işlemeleri ve detaylı dantel süslemeleri bulunuyor. Şeffaf tül, etek kısmında dökümlü ve zarif bir görünüm sağlıyor.",
+      "genelGörünüm": "Bu elbise, zarafeti ve ihtişamı bir araya getiriyor. Bordo renk, elbiseye ciddi bir duruş kazandırırken payet detayları şıklığı artırıyor. Özellikle kırmızı halı veya özel davetlerde tercih edilebilecek göz alıcı bir seçim."
+    },
+    {
+      "başlık": "64",
+      "renkVeKumaş": "Elbise canlı kırmızı tonlarında olup, üst kısmı yoğun dantel ve boncuk işlemeleriyle süslenmiş. Alt kısım sade ve zarif kumaşla tasarlanmış.",
+      "kesimVeStil": "Vücudu saran, omuzları açıkta bırakan kolsuz bir model. Elbise düz kesim olup, belden aşağıya doğru hafif bir balık formuna sahiptir. Alt kısmı yere kadar uzanan klasik ve şık bir tarza sahiptir.",
+      "süslemeler": "Üst kısmında yoğun dantel ve boncuk süslemeleri bulunuyor. Eteğin son kısmında küçük dantel detayları dikkat çekiyor, elbiseye zarif bir dokunuş katıyor.",
+      "genelGörünüm": "Kırmızı rengiyle cesur ve iddialı bir duruş sergileyen bu elbise, özel davetler ve gece etkinlikleri için mükemmel bir seçim sunuyor. Vücudu saran formu ve dantel detayları ile göz alıcı bir zarafet vurgulanmış."
+    },
+    {
+      "başlık": "65",
+      "renkVeKumaş": "Elbise koyu kırmızı tonlarında olup, saten ve dantel kumaş detaylarıyla tasarlanmış.",
+      "kesimVeStil": "Elbise vücudu saran, düz kesimli ve yere kadar uzanan bir tarza sahip. Kollarında ve omuzlarında büyük dantel pelerin benzeri detaylar mevcut, bu detaylar zarif bir görünüm katıyor.",
+      "süslemeler": "Kollar ve omuz kısmındaki geniş dantel işleme detayları elbiseye şıklık katıyor. Bu detaylar, elbisenin sade ve klasik yapısını dengeleyen göz alıcı süslemeler olarak öne çıkıyor.",
+      "genelGörünüm": "Elbisenin asil kırmızı rengi, dantel pelerin detayları ile birleşerek romantik ve sofistike bir hava yaratıyor. Özel etkinlikler ve davetler için ideal, zarif bir görünüm sunuyor."
+    },
+    {
+      "başlık": "66",
+      "renkVeKumaş": "Elbise parlak kırmızı renkli olup, şifon ve taş işlemeli detaylarla tamamlanmış.",
+      "kesimVeStil": "Elbise derin V yaka ve omuzlardan aşağı doğru hafifçe dökülen etek kısmı ile oldukça feminen bir kesime sahiptir. Üst kısmı bedeni saran, alt kısmı ise genişleyen bir kesime sahip.",
+      "süslemeler": "Göğüs ve bel kısmı boyunca ince işlenmiş taş detayları, elbiseye zarif bir ışıltı katıyor. Ayrıca, etek kısmı düz ve sade şifondan yapılmış, böylece üst kısmın işlemeleri daha fazla öne çıkıyor.",
+      "genelGörünüm": "Bu elbise, romantik ve dikkat çekici bir tasarıma sahiptir. Şık ve zarif yapısı, özellikle nişan veya akşam davetleri gibi özel etkinlikler için mükemmel bir tercih olacaktır."
+    },
+    {
+      "başlık": "67",
+      "renkVeKumaş": "Elbise derin kırmızı renkte olup, dantel detayları ve tül kumaşlarla tamamlanmıştır.",
+      "kesimVeStil": "Elbise uzun kollu, bedene oturan ve zemine kadar uzanan, balık kesim olarak tasarlanmıştır. Arka kısmında zarif bir tül detayı yer alıyor.",
+      "süslemeler": "Göğüs kısmında ince dantel işlemeler ve bel hattında zarif taş detayları bulunuyor. Kolları tamamen dantelle kaplanmış olup, elbiseye sofistike bir dokunuş ekliyor.",
+      "genelGörünüm": "Bu elbise klasik ve zarif bir görünüm sergiliyor. Hem kollarındaki dantel detaylar hem de arka kısmındaki tül eklemeler elbiseye romantik bir hava katıyor. Özel akşam davetleri ve nişan gibi etkinlikler için şık bir tercih olacaktır."
+    },
+    {
+      "başlık": "68",
+      "renkVeKumaş": "Elbise koyu lacivert tonlarında olup, dantel detayları ve saten benzeri parlak kumaşlarla tamamlanmıştır.",
+      "kesimVeStil": "Elbise, uzun kollu ve yerleri süpüren A-kesim tarzında tasarlanmıştır. Bel kısmında dikkat çekici bir kemer detayı bulunuyor.",
+      "süslemeler": "Elbisenin üst kısmı tamamen dantel işlemelerle kaplanmış olup, zarif taşlarla süslenmiştir. Kolları geniş ve hafif dökümlü bir kesime sahip, bu da elbiseye ekstra bir şıklık katıyor.",
+      "genelGörünüm": "Bu elbise, zarif ve sofistike bir görünüm sunuyor. Özellikle üst kısımdaki dantel detaylar ve beldeki kemer, modern ve şık bir dokunuş katıyor. Düğün davetleri ya da özel geceler için ideal bir tercih olabilir."
+    },
+    {
+      "başlık": "69",
+      "renkVeKumaş": "Elbise siyah tonlarında olup, ince askılı ve zarif bir kumaşa sahip. Üst kısımda çiçek desenli işlemeler ve arka kısmında şeffaf bir pelerin detayı bulunuyor.",
+      "kesimVeStil": "Dar kesimli, yere kadar uzanan, vücuda oturan ve zarif bir tasarıma sahip. Askılı omuz kısmı ve dökümlü pelerin detayı, elbiseye hareket katıyor.",
+      "süslemeler": "Elbisenin göğüs kısmında mor ve yeşil tonlarında çiçek desenli işlemeler bulunuyor. Pelerin detayı, siyah tül ile yapılmış ve elbiseye asil bir dokunuş katıyor.",
+      "genelGörünüm": "Bu elbise, sofistike ve göz alıcı bir şıklık sunuyor. Çiçek desenleri ve zarif pelerin detayıyla, hem modern hem de romantik bir hava yaratıyor. Gece davetleri ve özel etkinlikler için mükemmel bir seçenek."
+    },
+    {
+      "başlık": "70",
+      "renkVeKumaş": "Elbise koyu mavi tonlarında olup, parlak dantel detaylı kumaş ve saten benzeri bir kumaş ile tamamlanmış.",
+      "kesimVeStil": "Elbise iki katmanlı bir tasarıma sahip. İç kısmı mini dar kesimli olup, dış kısmında uzun bir etek detayı bulunuyor. Off-shoulder (omuzları açıkta bırakan) tasarımıyla dikkat çekiyor.",
+      "süslemeler": "Göğüs ve kol kısımlarında dantel detaylar hakim. Bel kısmında ise parlak taş işlemeleri bulunuyor, bu da elbiseye şık bir dokunuş katıyor.",
+      "genelGörünüm": "Bu elbise modern ve cesur bir tarz sunuyor. Hem kısa hem uzun elbise etkisi veren tasarımı, özellikle davetlerde fark yaratmak isteyenler için uygun bir seçim."
+    },
+    {
+      "başlık": "71",
+      "renkVeKumaş": "Elbise koyu mavi tonlarında olup, parıltılı dantel kumaş ve ince şifon pelerin detaylarıyla tamamlanmış.",
+      "kesimVeStil": "Elbise vücudu saran balık kesimli olup, şeffaf şifon pelerinler bel hizasından dökülerek zarif bir görünüm sağlıyor. Yüksek yakalı ve sıfır kollu tasarımıyla klasik bir dokunuş taşıyor.",
+      "süslemeler": "Elbisenin ön ve arka kısmında yoğun dantel işleme ve parıltılı detaylar bulunuyor. Pelerin, elbiseye sofistike ve gösterişli bir hava katıyor.",
+      "genelGörünüm": "Bu elbise, zarif ve gösterişli bir duruş sergileyerek, özellikle gece davetleri ve kırmızı halı etkinlikleri için ideal bir seçenek sunuyor."
+    },
+    {
+      "başlık": "72",
+      "renkVeKumaş": "Elbise zümrüt yeşili tonlarında olup, saten kumaş ve parlak işlemelerle süslenmiş dantel detaylara sahip.",
+      "kesimVeStil": "Yüksek yaka ve uzun kollu tasarımı, bel kısmında kemer detayıyla tamamlanmış. Elbisenin eteği bol kesimli olup, yırtmaç detayıyla feminen bir dokunuş katıyor.",
+      "süslemeler": "Üst kısım yoğun dantel işlemelerle kaplı olup, kol ve omuz detaylarında parıltılar mevcut. Kemer tokası da elbiseye zarif bir detay olarak eklenmiş.",
+      "genelGörünüm": "Bu elbise, zarif ve etkileyici bir duruş sergileyerek, özellikle özel davetler ve balo etkinlikleri için mükemmel bir tercih sunuyor."
+    },
+    {
+      "başlık": "73",
+      "renkVeKumaş": "Elbise zeytin yeşili tonlarında olup, şeffaf tül kumaş üzerine işlenmiş inci detayları ile zenginleştirilmiş.",
+      "kesimVeStil": "Derin V yakalı, uzun şeffaf kollara sahip olan bu elbise, belden aşağıya doğru genişleyen zarif bir kesime sahiptir. Tül detayları sayesinde elbise hafif ve akıcı bir görünüme sahip.",
+      "süslemeler": "Elbisenin tamamı, minik inci benzeri işlemelerle süslenmiş olup, özellikle bel ve gövde kısmındaki detaylar elbiseye zarif bir hava katıyor.",
+      "genelGörünüm": "Bu elbise, romantik ve zarif bir silüet oluşturarak, özellikle özel davetler ve nişan gibi etkinlikler için ideal bir seçim sunuyor."
+    },
+    {
+      "başlık": "74",
+      "renkVeKumaş": "Elbise koyu zeytin yeşili renginde olup, saten ve tül detaylarıyla tamamlanmıştır. Üst kısmı dantel süslemelerle zenginleştirilmişken, kollarında şeffaf tül kumaş kullanılmıştır.",
+      "kesimVeStil": "Elbisenin ön kısmında derin bir yırtmaç ve kısa dantel şort detayları yer alıyor. Kuşaklı ve kemerli tasarımıyla bele vurgu yapılmış, derin V yakalı kesimi modern bir hava katıyor.",
+      "süslemeler": "Omuz ve kollardaki ince dantel süslemeler, elbiseye zarif ve şık bir görünüm kazandırıyor. Belde yer alan metal detaylı kemer, elbiseye güçlü bir dokunuş katıyor.",
+      "genelGörünüm": "Bu elbise, modern kesimi ve şık süslemeleriyle hem zarif hem de iddialı bir görünüm sunuyor. Hem şıklığı hem de rahatlığı bir araya getirerek özel davetler için ideal bir seçimdir."
+    },
+    {
+      "başlık": "75",
+      "renkVeKumaş": "Elbise zarif bir mavi tonuna sahiptir. Üst kısım ince dantel işçiliği ile kaplanmış olup, tüm elbise zarif dantel kumaşlarla detaylandırılmıştır.",
+      "kesimVeStil": "Uzun kollu ve düz kesimli, vücuda oturan bir elbisedir. Bel kısmında kemerli bir vurgu bulunurken, yanlarda ekstra kumaş eklemeleriyle daha geniş ve gösterişli bir görünüm sağlanmıştır.",
+      "süslemeler": "Elbisenin üst kısmında ve kollarında dantel detaylar, taş ve boncuk süslemeleri yer almaktadır. Dantel süslemeler, elbiseye romantik bir dokunuş kazandırıyor.",
+      "genelGörünüm": "Bu elbise, zarif ve klasik bir görünüm sunuyor. Şıklığı ve feminen detayları ile özellikle özel davetler ve nişan törenleri için uygun bir seçimdir."
+    },
+    {
+      "başlık": "76",
+      "renkVeKumaş": "Elbise kahverengi tonlarında olup, dantel ve saten kumaşlarla tasarlanmıştır. Dantel, elbisenin üst kısmında ve kollarda yer almakta, alt kısımlarda ise düz ve parlak bir kumaş kullanılmıştır.",
+      "kesimVeStil": "Uzun kollu, vücuda oturan ve zarif bir siluete sahip olan elbise, yanlarda akıcı ve geniş kumaş katmanları ile hacimli bir görünüm kazandırılmıştır. Elbisenin düz ve uzun yapısı, zarafetini ön plana çıkarmaktadır.",
+      "süslemeler": "Üst kısım ve kollar yoğun dantel işçiliği ile kaplanmış, elbise genelinde sade ama şık bir tasarım tercih edilmiştir. Sade ama etkileyici dantel motifleri elbisenin sofistike görünümüne katkı sağlıyor.",
+      "genelGörünüm": "Bu elbise, asil ve ağır bir duruş sergileyen, özellikle resmi ve özel etkinlikler için uygun bir seçim sunuyor. Dantel detayları ve parlak kumaş geçişleriyle hem modern hem de klasik bir görünüm sağlıyor."
+    },
+    {
+      "başlık": "77",
+      "renkVeKumaş": "Elbise zümrüt yeşili olup, üst kısmında dantel veya şifon kumaş, alt kısmında ise mat saten veya krep kumaş kullanılmıştır. Bu kombinasyon elbiseye sofistike bir hava katmaktadır.",
+      "kesimVeStil": "Tek omuzlu, bedene oturan ve bel kısmından itibaren hafif genişleyen bir kesime sahiptir. Omuzdan aşağıya dökülen kumaş detayı elbiseye dramatik bir dokunuş kazandırırken, genel stil modern ve romantiktir.",
+      "süslemeler": "Elbisenin üst kısmında zarif dantel desenleri yer almakta olup, bel kısmı minimal süslemelerle tasarlanmıştır. Sadelik, dantel detaylarıyla zarif bir uyum içerisindedir.",
+      "genelGörünüm": "Bu elbise, zarif ve çarpıcı bir görünüm sergileyen bir tasarıma sahip. Zümrüt yeşili rengi ve detaylı işçiliği sayesinde, özel davetlerde şıklığı ile dikkat çekmektedir."
+    },
+    {
+      "başlık": "78",
+      "renkVeKumaş": "Elbise için en iddialı renk koyu gece mavisi olacaktır. Üst kısımda parlak saten, alt kısımda ise ince ve dökümlü bir tül veya şifon kumaş kullanılabilir. Bu kombinasyon elbiseye hem zarif hem de modern bir görünüm kazandırır.",
+      "kesimVeStil": "Derin V yaka kesimi ile üst bedeni vurgulayan ve bel kısmında kemer detayıyla tamamlanan bir tasarıma sahiptir. Etek kısmı geniş ve akıcı bir forma sahip, bu da elbiseye romantik bir hava katıyor. Sade ama etkili bir stil hedeflenmiş.",
+      "süslemeler": "Üst kısımda V yaka boyunca hafif parlak taş işlemeleri veya dantel detayları tercih edilebilir. Kemer detayı ise minimal ve zarif bir şekilde tasarlanmış, dikkat çekici ama abartısız bir süsleme sağlıyor.",
+      "genelGörünüm": "Bu elbise, hem zarif hem de akıcı bir görünüm sunuyor. Gece mavisi rengindeki saten ve tül kombinasyonu, özel etkinlikler için sofistike bir tercih olacaktır. Derin V yaka ve kemer detayı, modern ve şık bir duruş sağlıyor."
+    },
+    {
+      "başlık": "79",
+      "renkVeKumaş": "Bu elbise için en iddialı renk bordo olacaktır. Üst kısımda saten veya ipek kullanılırken, etek kısmında dantel detaylar ile hafif transparan bir tül tercih edilebilir. Bu kombinasyon elbiseye zarafet ve derinlik katacaktır.",
+      "kesimVeStil": "Elbisenin tek omuzlu kesimi ve bedene oturan tasarımı, modern ve sofistike bir görünüm yaratıyor. Belden itibaren genişleyen etek kısmı, hareketli ve akıcı bir form kazandırarak zarif bir siluet oluşturuyor.",
+      "süslemeler": "Eteğin üst kısmında dantel işlemeleri yer almakta olup, bu detaylar elbiseye ince bir zarafet katıyor. Tek omuz detayı sade bırakılmış, bu da elbisenin genel tasarımına dengeli bir görünüm veriyor.",
+      "genelGörünüm": "Elbise, bordo rengi ve zarif dantel detaylarıyla özel etkinlikler için dikkat çekici bir seçenek. Hem modern hem de klasik unsurları bir araya getiren tasarım, iddialı ve zarif bir duruş sergiliyor."
+    },
+    {
+      "başlık": "80",
+      "renkVeKumaş": "Bu elbise için en iddialı renk safir mavisi olacaktır. Üst kısımda dantel detaylar, etek kısmında ise saten ve dökümlü şifon kullanılabilir. Safir mavisi, bu tasarımın zarif ve asil görünümünü vurgulayacaktır.",
+      "kesimVeStil": "Elbisenin omuz kısmında asimetrik dantel detayı bulunuyor. Bel kısmındaki kıvrımlar, bedene oturan ve vücut hatlarını öne çıkaran bir kesim yaratmış. Etek kısmı ise uzun ve dökümlü, akıcı bir tarz sunuyor. Genel olarak modern ve zarif bir stil tercih edilmiş.",
+      "süslemeler": "Omuz ve yaka kısmında bulunan dantel süslemeler elbiseye zarif bir hava katıyor. Beldeki kıvrımlar da elbiseye doğal bir hareket katmış. Süslemeler sade ancak etkili bir şekilde tasarlanmış.",
+      "genelGörünüm": "Safir mavisi rengi ve dantel detaylarıyla bu elbise, zarif ve sofistike bir görünüm sunuyor. Modern dokunuşlarla birleşen bu tasarım, özel davetlerde göz alıcı bir seçenek olacaktır."
+    },
+    {
+      "başlık": "81",
+      "renkVeKumaş": "Elbise koyu bordo renginde olup, üst kısmı yoğun dantel işlemeli, alt kısmı ise saten kumaşla tasarlanmıştır. Üst kısımdaki dantel, derin dokulu bir görünüm sağlar.",
+      "kesimVeStil": "Elbise kolsuz olup, vücuda oturan ve üst kısmı dantel detaylarıyla dikkat çeken bir tasarıma sahiptir. Belden aşağısı genişleyerek akan bir kesimle tamamlanmış, sade ama etkileyici bir siluet yaratılmıştır.",
+      "süslemeler": "Elbisenin üst kısmı tamamen dantel işlemelerle kaplanmış olup, göğüs kısmında detaylı süslemeler bulunmaktadır. Dantel, zarif bir görünüm oluştururken saten kumaşın akıcı dokusu alt kısımda göz alıcı bir şekilde sergilenmiştir.",
+      "genelGörünüm": "Bu elbise, zarif ve sofistike duruşuyla özellikle gece davetlerinde göz kamaştırıcı bir etki yaratır. Dantel ve satenin birleşimi, modern ve klasik unsurları bir araya getirerek etkileyici bir görünüm sağlar."
+    },
+    {
+      "başlık": "82",
+      "renkVeKumaş": "Bu elbise için en iddialı renk siyah olacaktır. Üst kısmında parlak saten, etek kısmında ise daha mat ve tok bir kumaş tercih edilebilir. Siyah, bu tasarımın zarafetini ve modern görünümünü güçlendirecektir.",
+      "kesimVeStil": "Elbisenin uzun kollu, omuzları açık ve bedene tam oturan kesimi oldukça sofistike bir görünüm sunuyor. Bel kısmında bulunan fiyonk detayı, elbiseye hareket ve zarafet katıyor. Vücuda oturan yapısı ve etek kısmının hafif açılması, elbiseye dengeli bir siluet kazandırmış.",
+      "süslemeler": "Elbisenin arka kısmındaki fiyonk süslemesi dikkat çekici bir detay. Genel olarak sade bir tasarım tercih edilmiş, bu da fiyonk süslemesini ön plana çıkarıyor. Diğer süslemeler minimal tutulmuş.",
+      "genelGörünüm": "Bu siyah elbise, zarif ve sofistike bir görünüm sergiliyor. Fiyonk detayıyla birleşen sade ve şık tasarımı, özel davetler ve resmi etkinlikler için mükemmel bir seçenek olabilir."
+    },
+    {
+      "başlık": "83",
+      "renkVeKumaş": "Bu elbise için en iddialı renk altın sarısı olacaktır. Üst kısımdaki payetli detaylar parlak ve gösterişli bir hava katarken, alt kısımda şifon ya da tül gibi hafif ve akıcı bir kumaş kullanılabilir. Altın sarısı rengi, tasarımın göz alıcılığını vurgulayacaktır.",
+      "kesimVeStil": "Elbise tek omuzlu bir kesime sahip olup, üst kısmı payetlerle süslenmiştir. Bedene oturan ve ince çizgilerle süslenen alt kısmı ise uzun ve akıcı bir forma sahiptir. Genel olarak elbisenin hem modern hem de ihtişamlı bir stil sunduğunu söyleyebiliriz.",
+      "süslemeler": "Üst kısımda yer alan payet detayları elbiseye parlak ve göz alıcı bir dokunuş katmış. Alt kısımda ise sade bir stil tercih edilmiş, bu da üst kısımdaki süslemelerin daha fazla ön plana çıkmasını sağlamış.",
+      "genelGörünüm": "Altın sarısı rengi ve payet süslemeleriyle bu elbise, gösterişli ve ihtişamlı bir görünüm sunuyor. Özel geceler ve davetlerde dikkat çekici bir tercih olacaktır."
+    },
+    {
+      "başlık": "84",
+      "renkVeKumaş": "Bu tasarım için en iddialı renk pastel pembe olacaktır. Bel kısmında saten kumaş kullanılırken, eteklerde ve üst kısımda ince tül ve fırfır detayları bulunabilir. Pastel pembe rengi, elbisenin feminen ve romantik havasını vurgulayacaktır.",
+      "kesimVeStil": "Elbise, tek omuzlu ve fırfırlı detaylarla süslenmiş bir kesime sahip. Bel kısmındaki çiçek süslemesi ve eteğin kat kat fırfırlı yapısı, hareketli ve enerjik bir stil sunuyor. Bu tasarım, hem şirin hem de göz alıcı bir tarzı bir araya getiriyor.",
+      "süslemeler": "Bel kısmındaki büyük çiçek detayı ve eteklerdeki fırfır katmanları, elbisenin dikkat çekici süslemeleridir. Ayrıca, saten kemer üzerindeki noktalı süslemeler elbiseye zarif bir dokunuş katıyor.",
+      "genelGörünüm": "Pastel pembe rengi ve hareketli fırfır detaylarıyla bu elbise, genç ve enerjik bir görünüm sunuyor. Eğlenceli etkinliklerde veya yaz davetlerinde tercih edilebilecek neşeli bir tasarım."
+    },
+    {
+      "başlık": "85",
+      "renkVeKumaş": "Bu elbise için en iddialı renk gece mavisi olacaktır. Üst kısımda dantel ve işlemeler, alt kısımda ise hafif dökümlü bir şifon veya tül kullanılabilir. Gece mavisi, tasarımın sofistike ve asil havasını daha da ön plana çıkaracaktır.",
+      "kesimVeStil": "Elbisenin derin V yakası ve bedene oturan üst kısmı oldukça zarif bir stil sunuyor. Beldeki dantel işlemeleri ve eteğin uzun, akıcı formu modern ve zarif bir görünüm yaratıyor. Tasarımın genel havası, hem şık hem de dikkat çekici.",
+      "süslemeler": "Üst kısımda yer alan dantel işlemeleri ve bel kısmındaki çiçek detayları, elbiseye zarif ve romantik bir dokunuş katıyor. Alt kısmı sade tutulmuş, bu da üst kısımdaki işlemelerin daha belirgin olmasını sağlıyor.",
+      "genelGörünüm": "Gece mavisi ve işlemeli dantel detaylarıyla bu elbise, sofistike ve zarif bir görünüm sunuyor. Özel davetlerde, özellikle de gece etkinliklerinde tercih edilebilecek şık ve asil bir tasarım."
+    },
+    {
+      "başlık": "86",
+      "renkVeKumaş": "Bu elbise için en iddialı renk kraliyet mavisi olacaktır. Üst kısımda taş işlemeleri ile süslenmiş bir saten, alt kısımda ise akıcı bir şifon tercih edilebilir. Kraliyet mavisi, elbisenin zarafetini ve ihtişamını vurgulayacaktır.",
+      "kesimVeStil": "Elbise V yaka ve uzun, akıcı kollara sahip. Omuz ve bel kısmındaki taş işlemeleri elbiseye sofistike bir hava katıyor. Etek kısmı hafif volanlı ve geniş kesim, bu da elbiseye hareket kazandırıyor. Genel olarak romantik ve zarif bir tarz hakim.",
+      "süslemeler": "Omuz ve bel kısmındaki taş işlemeleri dikkat çekici süslemelerdir. Kollardaki akıcı şifon kumaş, elbiseye dramatik ve etkileyici bir dokunuş katıyor. Sadelikle süslemelerin dengesi elbiseye zarif bir görünüm kazandırmış.",
+      "genelGörünüm": "Kraliyet mavisi ve taş işlemeleriyle bu elbise, zarif ve ihtişamlı bir görünüm sunuyor. Hem romantik hem de sofistike dokunuşlarıyla özel davetlerde ve gece etkinliklerinde tercih edilebilecek bir tasarım."
+    },
+    {
+      "başlık": "87",
+      "renkVeKumaş": "Bu elbise için en iddialı renk inci beyazı olacaktır. Üst kısımdaki ince boncuk işlemeleriyle birlikte saten kumaş kullanılabilir. İnci beyazı, bu tasarımın zarif ve sofistike havasını öne çıkaracaktır.",
+      "kesimVeStil": "Elbise ince askılı ve bedene tam oturan bir yapıya sahip. Bel kısmında inci boncuk işlemeleri ve etek kısmında zarif bir saten kumaş kullanılmış. Eteğin hafif akıcı yapısı, elbiseye hareket kazandırırken genel olarak şık ve sofistike bir stil sunuyor.",
+      "süslemeler": "Üst kısımda ve bel çevresinde yer alan ince boncuk işlemeleri elbiseye zarif bir detay katmış. Saten kumaşın parlaklığı ve işleme detayları, bu tasarımın sade ama etkileyici bir görünüm kazanmasını sağlamış.",
+      "genelGörünüm": "İnci beyazı ve boncuk işlemeleriyle bu elbise, zarif ve sofistike bir duruş sergiliyor. Özel davetler ve gece etkinliklerinde tercih edilebilecek, dikkat çekici ve şık bir seçenek."
+    },
+    {
+      "başlık": "88",
+      "renkVeKumaş": "Bu elbise için en iddialı renk koyu gümüş olacaktır. Üst kısımda taş detayları ve şifon kumaş, alt kısımda ise ince saten kullanılabilir. Koyu gümüş rengi, elbiseye hem zarif hem de modern bir hava katacaktır.",
+      "kesimVeStil": "Elbise ince askılı ve bedene tam oturan bir kesime sahip. Beldeki taş detayları, elbiseye sofistike bir dokunuş katarken, eteğin akıcı ve hafif yapısı elbiseye zarif bir hareket kazandırmış. Genel stil hem modern hem de şık bir çizgiye sahip.",
+      "süslemeler": "Üst kısımda ve belde yer alan taş işlemeleri, elbiseye parlak ve dikkat çekici bir hava kazandırıyor. Şifon ve saten kumaşların kombinasyonu, elbisenin dengeli ve şık bir görünüm sunmasını sağlamış.",
+      "genelGörünüm": "Koyu gümüş ve taş detaylarıyla bu elbise, zarif ve modern bir görünüm sunuyor. Özellikle özel davetlerde, şık bir seçenek olarak tercih edilebilecek sofistike bir tasarım."
+    },
+    {
+      "başlık": "89",
+      "renkVeKumaş": "Bu elbise için en iddialı renk bordo olacaktır. Üst kısımda saten veya ipek kullanılabilirken, alt kısımda ince ve tok bir kumaş tercih edilebilir. Bordo, tasarımın sofistike ve çarpıcı havasını vurgulayacaktır.",
+      "kesimVeStil": "Bu straplez elbise, bedene oturan ve dar kesim bir yapıya sahip. Üst kısımda göğüs kısmını saran volan detaylar, elbiseye hareket kazandırmış. Belden aşağı doğru daralan kesim, modern ve zarif bir stil sunuyor.",
+      "süslemeler": "Elbisenin göğüs kısmındaki volan detayları, hareketli ve dikkat çekici bir süsleme oluşturuyor. İnce askılar ve minimal süslemeler, elbisenin genel zarif yapısıyla uyumlu bir bütünlük sağlıyor.",
+      "genelGörünüm": "Bordo rengi ve volan detaylarıyla bu elbise, modern ve sofistike bir görünüm sergiliyor. Şık ve dikkat çekici bir tarz sunarak özel davetlerde öne çıkabilecek bir tasarım."
+    },
+    {
+      "başlık": "90",
+      "renkVeKumaş": "Bu elbise için en iddialı renk açık mor (lavanta) olacaktır. Üst kısımda ince saten ve likra tül, alt kısımda ise kristal tül kullanılabilir. Lavanta rengi, bu tasarımın genç ve enerjik havasını öne çıkaracaktır.",
+      "kesimVeStil": "Elbise, ince askılı ve bedene oturan üst kısım ile başlıyor. Belden itibaren kat kat fırfırlı bir etek yapısı mevcut. Tasarımın üst kısmı bedeni saran, alt kısmı ise genişleyerek hareketli ve eğlenceli bir stil sunuyor.",
+      "süslemeler": "Üst kısımda saten ve boncuk işlemeleri bulunuyor, bu da elbiseye zarif bir parlaklık katıyor. Fırfırlı etek, elbiseye daha genç ve eğlenceli bir görünüm kazandırıyor. Alt kısımda kullanılan kristal tül, elbiseye hafif bir hacim ve zarafet ekliyor.",
+      "genelGörünüm": "Lavanta rengi ve fırfırlı detaylarıyla bu elbise, genç ve enerjik bir duruş sergiliyor. Eğlenceli etkinlikler ve yaz davetleri için ideal, neşeli ve dikkat çekici bir tasarım."
+    },
+    {
+      "başlık": "91",
+      "renkVeKumaş": "Bu elbise için en iddialı renk pastel pembe olacaktır. Üst kısımda ince saten, alt kısımda ise hafif şifon ve fırfır detaylı kumaş kullanılabilir. Pastel pembe rengi, elbiseye romantik ve zarif bir hava katacaktır.",
+      "kesimVeStil": "Elbise ince askılı ve üst bedeni saran bir kesime sahip. Beldeki çiçek süslemesi ve alt kısmındaki hafif dalgalı fırfırlar, tasarıma hareket kazandırıyor. Etek kısmı akıcı ve zarif bir tarz sunarken, genel stil hem modern hem de romantik bir çizgide.",
+      "süslemeler": "Beldeki büyük çiçek süslemesi elbiseye dikkat çekici bir detay katmış. Etek kısmındaki şifon kumaşın hafif dalgalı yapısı ise elbiseye romantik ve zarif bir dokunuş ekliyor. Üst kısmı sade ama etkili bir şekilde tasarlanmış.",
+      "genelGörünüm": "Pastel pembe ve çiçek süslemesiyle bu elbise, zarif ve romantik bir görünüm sunuyor. Özel etkinlikler veya yaz davetleri için ideal, şık ve dikkat çekici bir tasarım."
+    },
+    {
+      "başlık": "92",
+      "renkVeKumaş": "Bu elbise için en iddialı renk siyah olacaktır. Üst kısımda parlak saten kumaş tercih edilebilir, alt kısımda ise tok ve mat bir kumaş kullanılabilir. Siyah, elbisenin şıklığını ve vücuda oturan kesimini vurgulayacaktır.",
+      "kesimVeStil": "Straplez ve korseli yapısıyla dikkat çeken elbise, bedene tam oturan ve balık kesim tarzında tasarlanmış. Gövde kısmında kullanılan korse detayları, beli daha ince gösterirken, eteğin açılan formu elbiseye zarif bir hareket kazandırıyor.",
+      "süslemeler": "Üst kısmında yer alan fiyonk detayı ve arka kısımdaki bağcık detayları, elbiseye zarif ve sofistike bir dokunuş katıyor. Süslemeler genel olarak sade tutulmuş, bu da elbisenin modern ve etkileyici bir görünüm kazanmasını sağlamış.",
+      "genelGörünüm": "Siyah ve korseli yapısıyla bu elbise, zarif ve şık bir görünüm sergiliyor. Balık kesim tarzı ve fiyonk detaylarıyla dikkat çekici bir tasarım olarak, özel davetlerde tercih edilebilecek sofistike bir seçenek."
+    },
+    {
+      "başlık": "93",
+      "renkVeKumaş": "Elbise deniz mavisi tonlarında olup, saten ve dantel karışımı kumaşlardan oluşuyor. Üst kısmı saten kumaşla, etek kısmı ise dantel detaylarla süslenmiş.",
+      "kesimVeStil": "Omuzları açık, korsajlı bir üst kısma sahip olan elbise, bel bölgesinde sıkı otururken, etek kısmında açılarak dökümlü bir kesime sahip. Etek kısmında derin bir yırtmaç ile hareket kazandırılmış.",
+      "süslemeler": "Göğüs kısmında yoğun dantel ve işlemeler yer alıyor, bel bölgesinde ise şık bir toka detayı bulunuyor. Üst kısımda dikkat çekici taş işlemeleri yer almakta.",
+      "genelGörünüm": "Zarif ve modern bir görünüm sunan bu elbise, özellikle özel davetler için ideal. Şık dantel ve saten kombinasyonu, sofistike bir stil arayanlar için mükemmel bir seçim sunuyor."
+    },
+    {
+      "başlık": "94",
+      "renkVeKumaş": "Elbise derin bir koyu mavi renkte olup, kadife kumaştan yapılmıştır. Kumaşın parlak ve yumuşak dokusu, elbiseye lüks bir hava katmaktadır.",
+      "kesimVeStil": "Uzun kollu, kare yakalı ve bel bölgesinde sıkı oturan elbise, kalçadan itibaren hafifçe genişleyen deniz kızı kesimine sahiptir. Bel kısmında tokalı bir kemer detayı bulunmaktadır.",
+      "süslemeler": "Elbisenin dikkat çekici tokalı kemer detayı, elbisenin zarif stilini güçlendiren basit ama etkili bir süslemedir. Kadife kumaşın doğal parlaklığı, süslemelerle rekabet etmeksizin elbisenin ön planda olmasını sağlar.",
+      "genelGörünüm": "Kadife kumaşın şıklığı ve deniz kızı kesimiyle birleşen modern detaylar, bu elbiseyi özel davetler için sofistike ve şık bir seçim haline getiriyor."
+    },
+    {
+      "başlık": "95",
+      "renkVeKumaş": "Elbise zeytin yeşili tonlarında olup, akışkan kumaşıyla oldukça sofistike bir görünüm sunuyor. Üst kısmında ise işlemeli şeffaf tül kollar bulunuyor, bu da elbiseye zarafet katıyor.",
+      "kesimVeStil": "Uzun kollu, yuvarlak yaka ve göğüs kısmında büzgü detaylarıyla tasarlanmış bu elbise, beli saran dar bir kesime sahip olup, bacak kısmında derin bir yırtmaç bulunuyor. Vücudu saran bu tasarım, elbiseyi hem zarif hem de şık kılıyor.",
+      "süslemeler": "Kol ve omuz kısmında işlenmiş dantel ve taş detayları elbiseye lüks bir hava katarken, elbisenin genel sadeliğiyle dengeli bir şekilde öne çıkıyor.",
+      "genelGörünüm": "Bu elbise, sofistike ve zarif detaylarıyla birlikte sade bir duruş sergiliyor. Özellikle özel davetler ve gece etkinlikleri için mükemmel bir seçim."
+    },
+    {
+      "başlık": "96",
+      "renkVeKumaş": "Elbise canlı pembe tonlarında olup, çiçek desenli dantel kumaş ile detaylandırılmış. Parlak ve dikkat çekici kumaşı, elbiseye feminen bir hava katıyor.",
+      "kesimVeStil": "Kolsuz, yuvarlak yaka kesimli bu elbise, bel kısmında büyük bir kumaş kuşakla tamamlanmış. A kesim eteği ile vücuda zarif bir form kazandırıyor.",
+      "süslemeler": "Elbisenin tamamı ince çiçek desenleriyle işlenmiş dantel kumaşla kaplanmış. Bel kısmındaki büyük kumaş kuşak, tasarımın odak noktalarından biri.",
+      "genelGörünüm": "Bu elbise, modern ve zarif detaylarıyla günlük veya resmi etkinliklerde fark yaratmak isteyenler için ideal bir seçenek. Canlı rengi ve desenli kumaşı ile dinamik bir görünüm sunuyor."
+    },
+    {
+      "başlık": "97",
+      "renkVeKumaş": "Elbise siyah renkte olup, üst kısmında ince dantel kumaş kullanılmış ve parlak detaylarla süslenmiş.",
+      "kesimVeStil": "V yaka ve uzun kollu, dantel kumaş detaylarıyla zarif bir stil oluşturulmuş. Elbise bele kadar dar olup, aşağıya doğru genişleyen bir formda tasarlanmış.",
+      "süslemeler": "Göğüs kısmında dantel üzerine ince parlak taşlarla işlenmiş süslemeler yer alıyor. Ayrıca omuz kısmı drapelerle hacim kazandırılmış.",
+      "genelGörünüm": "Zarif ve sofistike bir duruşa sahip olan bu elbise, hem modern hem de klasik unsurları birleştiriyor. Resmi davetler ve özel etkinlikler için dikkat çekici bir seçenek."
+    },
+    {
+      "başlık": "98",
+      "renkVeKumaş": "Elbise iki renkli olup, üst kısmı beyaz, alt kısmı ise siyah tonlarında tasarlanmış. Alt kısımda kat kat siyah kumaş kullanılmış, üst kısmı ise sade bir beyaz kumaşla tamamlanmış.",
+      "kesimVeStil": "Straplez kesime sahip elbisenin üst kısmı dar, alt kısmı ise geniş ve hacimli olarak tasarlanmış. Alt kısımda hacimli bir görünüm için katmanlı kumaş detayları kullanılmış.",
+      "süslemeler": "Üst kısımda sade beyaz kumaş tercih edilmesine rağmen alt kısmında dramatik katmanlar dikkat çekiyor. Kumaşın parlaklığı ve kalınlığı, hacimli ve etkileyici bir görünüm oluşturuyor.",
+      "genelGörünüm": "Bu elbise, zarif ve sofistike bir hava sunarken, özellikle gösterişli alt kısmıyla cesur bir stil sergiliyor. Hem modern hem de klasik bir dokunuşa sahip."
+    },
+    {
+      "başlık": "99",
+      "renkVeKumaş": "Elbise siyah ve beyaz renk kombinasyonuna sahip. Alt kısım siyah, üst kısım ise beyaz tonlarında tasarlanmış. Beyaz kısımda zarif işlemeler mevcut.",
+      "kesimVeStil": "Omuzları açıkta bırakan straplez tarzda bir elbise. Alt kısmı geniş, A-kesim olarak dökülmekte. Beyaz üst kısmı bol kesimli ve şık bir kaplama ile tamamlanmış.",
+      "süslemeler": "Beyaz üst kısımda işlemeli detaylar bulunuyor. Üst kısmın beyazlığı elbiseye zarif bir görünüm katarken, siyah alt kısmı sade ama etkileyici bir duruş sergiliyor.",
+      "genelGörünüm": "Bu elbise, klasik renklerin modern bir şekilde buluştuğu, sade ama şıklığı ön plana çıkaran bir stil sunuyor. Özellikle resmi davetler için zarif bir seçenek."
+    },
+    {
+      "başlık": "100",
+      "renkVeKumaş": "Elbise canlı limon yeşili tonlarında olup, şık ve dikkat çekici bir kumaş kullanılmıştır. Üst kısım drapeli saten kumaştan yapılmıştır, alt kısım ise üzerindeki yuvarlak ve desenli detaylarla dikkat çeken hafif tülden yapılmıştır.",
+      "kesimVeStil": "Tek omuzlu bir tasarıma sahip olan bu elbise, üst kısmı drapeli ve tek omuzda büyük bir fiyonk ile tamamlanmış. Alt kısmı ise yere kadar uzanan, volanlı ve dağınık bir tarzda tasarlanmış.",
+      "süslemeler": "Alt kısımda çok sayıda yuvarlak ve parlak detaylar bulunmaktadır. Bu yuvarlak detaylar elbisenin her yerine yayılmış ve parlak taşlarla süslenmiştir. Tek omuzda büyük bir fiyonk detayı mevcut.",
+      "genelGörünüm": "Bu elbise, iddialı bir şıklık sunarken modern bir görünüm sağlıyor. Canlı rengi ve detaylarıyla dikkat çeken bu tasarım, özel davetler ve gösterişli etkinlikler için mükemmel bir tercih olabilir."
+    },
+    {
+      "başlık": "101",
+      "renkVeKumaş": "Elbise sıcak kahverengi tonlarında tasarlanmıştır. Üst kısmı payetli lez dantel kumaştan oluşur, alt kısmı ise düz krep kumaştan üretilmiştir. Dantelin zarif dokusu ve krep kumaşın pürüzsüz yüzeyi birlikte sofistike bir görünüm yaratır.",
+      "kesimVeStil": "Ceket yakalı olmayan, bisiklet yaka ve üç çeyrek kollu bir modeldir. Bel kısmında peplum detay bulunur ve etek kısmı vücuda oturan, yere kadar uzanan balık formundadır. Bu kesim, hem klasik hem de modern bir siluet sunar.",
+      "süslemeler": "Üst kısım tamamen payetli lez dantel ile süslenmiştir. Dantel üzerine işlenmiş parlak payetler ışığı yansıtarak ışıltılı bir etki oluşturur. Alt kısım sade bırakılarak dantelli üst bölgenin ön plana çıkması sağlanmıştır.",
+      "genelGörünüm": "Bu kahverengi abiye, zarafeti ve sadeliği dengeli biçimde yansıtır. Dantelli parlak üst kısmı ile dikkat çekerken, sade krep eteğiyle asil bir duruş sergiler. Resmî davetler, nişan törenleri ve akşam yemekleri için şık bir tercihtir."
+    },
+    {
+      "başlık": "102",
+      "renkVeKumaş": "Elbise sıcak kahverengi tonlarında olup tamamen lez dantel kumaştan üretilmiştir. Dantelin üzerine ince parlak iplikler işlenmiş, böylece kumaşa hafif bir ışıltı kazandırılmıştır. Mat ve parlak dokuların dengesi zarif bir yüzey oluşturur.",
+      "kesimVeStil": "Elbise, ceket yakalı ve uzun kollu bir tasarıma sahiptir. Bel kısmı ince bir kemerle vurgulanmış ve peplum detayla tamamlanmıştır. Etek kısmı balık formundadır, kalçadan itibaren zarif biçimde genişleyerek yere kadar uzanır. Bu kesim hem klasik hem de güçlü bir duruş sergiler.",
+      "süslemeler": "Kumaşın tamamı dantel işlemelidir ve dantelin üzerine serpiştirilmiş ince parlak dokular elbiseye sofistike bir parıltı kazandırır. Ön kısımda iki düğme detayı bulunmaktadır, bu da ceketin şıklığını pekiştirir.",
+      "genelGörünüm": "Bu abiye, zarif ve otoriter bir tarzı bir araya getirir. Dantel detaylarıyla feminen bir dokunuş sağlarken, ceket formu güçlü bir duruş sunar. Resmî davetler, söz ve nişan törenleri için asil bir seçenektir."
+    },
+    {
+      "başlık": "103",
+      "renkVeKumaş": "Elbise metalik gri tonlarında olup üst kısmı mat saten, alt kısmı ise tamamen parlak payet kumaştan tasarlanmıştır. Kumaşın alt bölümü ışığı yoğun biçimde yansıtarak elbiseye ışıltılı ve sofistike bir görünüm kazandırır. Üst bölümdeki mat saten kumaş zarif bir denge sağlar.",
+      "kesimVeStil": "Tek omuzlu asimetrik bir kesime sahiptir. Göğüs kısmı çapraz drapelerle hareketlendirilmiş, etek kısmı ise vücuda oturan ve hafif balık formunda yere kadar uzanan bir şekilde tasarlanmıştır. Ense kısmında aynı kumaştan yapılmış bir choker detayı ve ona bağlı ince tül kuyruk uzanır.",
+      "süslemeler": "Alt bölüm tamamen parlak payetlerle kaplanmıştır. Tek omuzdan başlayan tül detay, omuzdan aşağıya zarif biçimde sarkar ve üzerine minik taş işlemeler serpiştirilmiştir. Drapeli üst kısmı sade tutularak alt bölümdeki ışıltı ön plana çıkarılmıştır.",
+      "genelGörünüm": "Bu gri tonlarındaki abiye, modern çizgilerle zarafeti birleştirir. Tek omuz kesimi ve tül detayı ile asil, payetli alt kısmı sayesinde dikkat çekici bir şıklık sunar. Gece davetleri, gala ve özel kutlamalar için mükemmel bir tercihtir."
+    }
+
+
+
+
+
+    ]
+}
